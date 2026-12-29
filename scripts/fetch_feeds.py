@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch latest RSS/Atom items defined in feeds.json and update data/briefing.json.
+"""Fetch latest RSS/Atom items (including cover images) defined in feeds.json and update data/briefing.json.
 
 Uses Python standard library only so GitHub Actions runs fast with zero extra dependencies.
 """
@@ -22,7 +22,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FEEDS_FILE = ROOT / "feeds.json"
 OUT_FILE = ROOT / "data" / "briefing.json"
 
-USER_AGENT = "DailyRadarBot/1.0 (+https://github.com/aziozy/daily-radar)"
+USER_AGENT = "DailyRadarBot/1.1 (+https://github.com/aziozy/daily-radar)"
+IMG_RE = re.compile(r"""<img[^>]+src=["']([^"']+)["']""", re.IGNORECASE)
+YT_ID_RE = re.compile(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})")
 
 
 def strip_html(raw: str) -> str:
@@ -72,6 +74,63 @@ def local_name(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
 
+def clean_image_url(url: str) -> str:
+    url = html.unescape((url or "").strip())
+    if url.startswith("//"):
+        url = "https:" + url
+    if not url.startswith(("https://", "http://")):
+        return ""
+    # Skip tiny tracking pixels / avatar icons
+    low = url.lower()
+    if any(skip in low for skip in ("1x1", "pixel", "spacer", "gravatar", "feedburner")):
+        return ""
+    return url
+
+
+def youtube_thumb(url: str) -> str:
+    if "youtube.com" in url or "youtu.be" in url:
+        m = YT_ID_RE.search(url)
+        if m:
+            return f"https://i.ytimg.com/vi/{m.group(1)}/hqdefault.jpg"
+    return ""
+
+
+def extract_image(entry: ET.Element, link: str, raw_html_candidates: list[str]) -> str:
+    # 1. Explicit media:thumbnail / media:content / enclosure
+    for el in entry.iter():
+        ln = local_name(el.tag)
+        if ln == "thumbnail":
+            cand = clean_image_url(el.attrib.get("url", ""))
+            if cand:
+                return cand
+        elif ln == "content" and ("url" in el.attrib):
+            mtype = el.attrib.get("type", "").lower()
+            medium = el.attrib.get("medium", "").lower()
+            if not mtype or mtype.startswith("image/") or medium == "image":
+                cand = clean_image_url(el.attrib.get("url", ""))
+                if cand:
+                    return cand
+        elif ln == "enclosure":
+            mtype = el.attrib.get("type", "").lower()
+            if mtype.startswith("image/"):
+                cand = clean_image_url(el.attrib.get("url", ""))
+                if cand:
+                    return cand
+
+    # 2. First <img> in description/content HTML
+    for blob in raw_html_candidates:
+        if not blob:
+            continue
+        m = IMG_RE.search(html.unescape(blob))
+        if m:
+            cand = clean_image_url(m.group(1))
+            if cand:
+                return cand
+
+    # 3. YouTube deterministic high-res thumbnail fallback
+    return youtube_thumb(link)
+
+
 def fetch_xml(url: str, timeout: int = 15) -> bytes:
     req = urllib.request.Request(
         url,
@@ -97,30 +156,38 @@ def parse_feed(xml_bytes: bytes, feed_meta: dict, limit: int) -> list[dict]:
                     return val
         return ""
 
+    def all_child_texts(parent: ET.Element, *names: str) -> list[str]:
+        name_set = set(names)
+        return [text_of(ch) for ch in parent if local_name(ch.tag) in name_set and text_of(ch)]
+
     root_name = local_name(root.tag)
-    if root_name == "rss" or root_name == "RDF":
+    if root_name in ("rss", "RDF"):
         entries = [el for el in root.iter() if local_name(el.tag) == "item"]
         for entry in entries[:limit]:
             title = strip_html(child_text(entry, "title"))
             link = child_text(entry, "link")
             if not title or not link:
                 continue
-            desc = child_text(entry, "description", "encoded", "summary")
+            raw_blobs = all_child_texts(entry, "description", "encoded", "summary", "content")
+            desc = raw_blobs[0] if raw_blobs else ""
             pub = child_text(entry, "pubDate", "date", "updated")
-            items.append(
-                {
-                    "id": make_id(link),
-                    "topic": feed_meta["topic"],
-                    "platform": feed_meta["platform"],
-                    "source": feed_meta["name"],
-                    "date": parse_date(pub),
-                    "duration": "RSS 订阅",
-                    "title": title,
-                    "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新内容，点击原文查看详情。",
-                    "tags": [feed_meta["platform"]],
-                    "url": link,
-                }
-            )
+            image = extract_image(entry, link, raw_blobs)
+            item = {
+                "id": make_id(link),
+                "topic": feed_meta["topic"],
+                "platform": feed_meta["platform"],
+                "source": feed_meta["name"],
+                "date": parse_date(pub),
+                "duration": "RSS 订阅",
+                "title": title,
+                "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新内容，点击原文查看详情。",
+                "tags": [feed_meta["platform"]],
+                "url": link,
+            }
+            if image:
+                item["image"] = image
+            items.append(item)
+
     elif root_name == "feed":
         entries = [el for el in root if local_name(el.tag) == "entry"]
         for entry in entries[:limit]:
@@ -134,27 +201,31 @@ def parse_feed(xml_bytes: bytes, feed_meta: dict, limit: int) -> list[dict]:
                         link = href
             if not title or not link:
                 continue
-            desc = child_text(entry, "summary", "content")
+            raw_blobs = all_child_texts(entry, "summary", "content")
+            desc = raw_blobs[0] if raw_blobs else ""
             if not desc:
                 for sub in entry.iter():
                     if local_name(sub.tag) == "description" and text_of(sub):
                         desc = text_of(sub)
+                        raw_blobs.append(desc)
                         break
             pub = child_text(entry, "published", "updated")
-            items.append(
-                {
-                    "id": make_id(link),
-                    "topic": feed_meta["topic"],
-                    "platform": feed_meta["platform"],
-                    "source": feed_meta["name"],
-                    "date": parse_date(pub),
-                    "duration": "视频更新" if feed_meta["platform"] == "YouTube" else "RSS 订阅",
-                    "title": title,
-                    "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新更新，点击直达原文。",
-                    "tags": [feed_meta["platform"]],
-                    "url": link,
-                }
-            )
+            image = extract_image(entry, link, raw_blobs)
+            item = {
+                "id": make_id(link),
+                "topic": feed_meta["topic"],
+                "platform": feed_meta["platform"],
+                "source": feed_meta["name"],
+                "date": parse_date(pub),
+                "duration": "视频更新" if feed_meta["platform"] == "YouTube" else "RSS 订阅",
+                "title": title,
+                "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新更新，点击直达原文。",
+                "tags": [feed_meta["platform"]],
+                "url": link,
+            }
+            if image:
+                item["image"] = image
+            items.append(item)
 
     return items
 
@@ -162,7 +233,7 @@ def parse_feed(xml_bytes: bytes, feed_meta: dict, limit: int) -> list[dict]:
 def main() -> int:
     config = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))
     per_feed = int(config.get("max_items_per_feed", 4))
-    max_total = int(config.get("max_total_items", 60))
+    max_total = int(config.get("max_total_items", 72))
 
     existing_data = {"items": [], "digest": [], "issue": 1}
     if OUT_FILE.exists():
@@ -184,7 +255,8 @@ def main() -> int:
             if parsed:
                 fetched.extend(parsed)
                 ok_sources.append(name)
-                print(f"[ok] {name}: {len(parsed)} items")
+                with_img = sum(1 for x in parsed if x.get("image"))
+                print(f"[ok] {name}: {len(parsed)} items ({with_img} with images)")
             else:
                 failed_sources.append(name)
                 print(f"[empty] {name}")
@@ -196,10 +268,18 @@ def main() -> int:
         print("[warn] no fresh items fetched; keeping existing briefing.json")
         return 0
 
-    # Deduplicate by URL, keeping freshly fetched items first, then preserving older curated items
+    # Backfill YouTube thumbnails on any existing items that didn't have images yet
+    existing_items = existing_data.get("items", [])
+    for it in existing_items:
+        if not it.get("image"):
+            yt_img = youtube_thumb(it.get("url", ""))
+            if yt_img:
+                it["image"] = yt_img
+
+    # Deduplicate by URL, preferring freshly fetched items (so images stay fresh)
     seen: set[str] = set()
     merged: list[dict] = []
-    for item in fetched + existing_data.get("items", []):
+    for item in fetched + existing_items:
         url = item.get("url", "").strip()
         if not url or url in seen:
             continue
@@ -228,7 +308,8 @@ def main() -> int:
 
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[done] wrote {len(merged)} items to {OUT_FILE} (ok={len(ok_sources)}, fail={len(failed_sources)})")
+    total_img = sum(1 for x in merged if x.get("image"))
+    print(f"[done] wrote {len(merged)} items ({total_img} with images) to {OUT_FILE}")
     return 0
 
 

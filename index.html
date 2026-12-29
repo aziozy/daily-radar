@@ -591,9 +591,47 @@
       border: 1px solid var(--line);
       color: var(--ink);
     }
+    .card.has-media { padding-top: 0; overflow: hidden; }
+    .card-media {
+      position: relative;
+      margin: 0 -15px 4px;
+      aspect-ratio: 16 / 9.5;
+      background: linear-gradient(135deg, #FFF3BF 0%, #EFECE1 100%);
+      overflow: hidden;
+    }
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .card:active .card-media img { transform: scale(1.03); }
+    .card-media-overlay {
+      position: absolute;
+      inset: 0 0 auto 0;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: linear-gradient(180deg, rgba(20, 20, 18, 0.42) 0%, rgba(20, 20, 18, 0) 100%);
+    }
+    .card-media-overlay .date-pill {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: #FFFFFF;
+      background: rgba(30, 30, 29, 0.56);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .card-body { display: flex; flex-direction: column; gap: 8px; flex: 1; }
     .badge.yt { background: #FDECE9; border-color: rgba(180, 74, 62, 0.15); color: var(--danger); }
     .badge.pin { background: var(--amber-soft); border-color: rgba(224, 174, 18, 0.25); color: #785500; }
     .badge.news { background: #E9EFF8; border-color: rgba(45, 92, 168, 0.16); color: #2D5CA8; }
+    .badge.drama { background: #F3E9FC; border-color: rgba(114, 59, 166, 0.18); color: #6B369E; }
     .topic-label { color: var(--ink-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .date-label { color: var(--ink-muted); font-variant-numeric: tabular-nums; flex-shrink: 0; }
 
@@ -890,6 +928,25 @@
       </div>
 
       <div class="glass-card">
+        <h2 class="panel-title">影视追剧直达（美 / 英 / 韩 / 日 / 台 / 电影）</h2>
+        <p class="panel-sub">快速查新剧播出表、评分与热议剧透。</p>
+        <div class="link-grid">
+          <a class="quick-link" target="_blank" rel="noopener" href="https://movie.douban.com/explore">
+            <div>豆瓣电影 / 热门新片<br><span class="sub">高分榜单 / 近期院线与流媒体</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://movie.douban.com/tv/">
+            <div>豆瓣热门剧集<br><span class="sub">美剧 / 英剧 / 韩剧 / 日剧 / 台剧</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://mydramalist.com/shows/upcoming">
+            <div>MyDramaList 亚洲剧日历<br><span class="sub">最新韩剧 / 日剧 / 台剧档期与海报</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(%E7%BE%8E%E5%89%A7%20OR%20%E8%8B%B1%E5%89%A7%20OR%20%E9%9F%A9%E5%89%A7%20OR%20%E6%97%A5%E5%89%A7%20OR%20%E5%8F%B0%E5%89%A7%20OR%20new%20series)&src=typed_query&f=top">
+            <div>𝕏 追剧与影评热议<br><span class="sub">剧透讨论 / 必看推荐</span></div><span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="glass-card">
         <h2 class="panel-title">Pinterest 视觉灵感直达</h2>
         <p class="panel-sub">休息时一键刷高审美瀑布流。</p>
         <div class="link-grid">
@@ -1052,6 +1109,7 @@
     /* ===== App State ===== */
     const TOPICS = [
       { id: 'all', label: '全部' },
+      { id: 'drama', label: '影视追剧' },
       { id: 'ai', label: 'AI 自动化' },
       { id: 'ui', label: 'UI / 动效' },
       { id: 'design', label: '空间与视觉' },
@@ -1106,6 +1164,7 @@
       if (platform === 'YouTube') return 'yt';
       if (platform === 'Pinterest') return 'pin';
       if (platform === '国际新闻') return 'news';
+      if (platform === '影视资讯') return 'drama';
       return '';
     }
 
@@ -1198,21 +1257,36 @@
       grid.innerHTML = list.map(item => {
         const isRead = state.readIds.includes(item.id);
         const isSaved = state.savedIds.includes(item.id);
+        const hasImg = Boolean(item.image);
         return `
-          <article class="card ${isRead && state.nav !== 'saved' ? 'read' : ''}">
-            <div class="card-top">
-              <div class="badge-group">
-                <span class="badge ${badgeClass(item.platform)}">${esc(item.platform)}</span>
-                <span class="topic-label">${topicLabel(item.topic)}</span>
+          <article class="card ${hasImg ? 'has-media' : ''} ${isRead && state.nav !== 'saved' ? 'read' : ''}">
+            ${hasImg ? `
+              <a class="card-media" href="${esc(item.url)}" target="_blank" rel="noopener" data-open="${esc(item.id)}">
+                <img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy" referrerpolicy="no-referrer"
+                     onerror="this.closest('.card-media').style.display='none'; this.closest('.card').classList.remove('has-media');" />
+                <div class="card-media-overlay">
+                  <span class="badge ${badgeClass(item.platform)}">${esc(item.platform)}</span>
+                  <span class="date-pill">${esc(item.date || '')}</span>
+                </div>
+              </a>
+            ` : `
+              <div class="card-top">
+                <div class="badge-group">
+                  <span class="badge ${badgeClass(item.platform)}">${esc(item.platform)}</span>
+                  <span class="topic-label">${topicLabel(item.topic)}</span>
+                </div>
+                <span class="date-label">${esc(item.date || '')}</span>
               </div>
-              <span class="date-label">${esc(item.date || '')}</span>
-            </div>
-            <h3 class="card-title">
-              <a href="${esc(item.url)}" target="_blank" rel="noopener" data-open="${esc(item.id)}">${esc(item.title)}</a>
-            </h3>
-            <p class="card-summary">${esc(item.summary)}</p>
-            <div class="tags">
-              ${(item.tags || []).slice(0, 3).map(tag => `<span class="tag">#${esc(tag)}</span>`).join('')}
+            `}
+            <div class="card-body">
+              ${hasImg ? `<div class="topic-label" style="font-size:11.5px">${topicLabel(item.topic)}</div>` : ''}
+              <h3 class="card-title">
+                <a href="${esc(item.url)}" target="_blank" rel="noopener" data-open="${esc(item.id)}">${esc(item.title)}</a>
+              </h3>
+              <p class="card-summary">${esc(item.summary)}</p>
+              <div class="tags">
+                ${(item.tags || []).slice(0, 3).map(tag => `<span class="tag">#${esc(tag)}</span>`).join('')}
+              </div>
             </div>
             <div class="card-foot">
               <span class="source-name">${esc(item.source)}</span>

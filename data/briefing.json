@@ -35,6 +35,87 @@
   ],
   "items": [
     {
+      "id": "scmp-best-asian-films-2026",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "SCMP · 影评年度榜",
+      "date": "2026-12-21",
+      "duration": "年度片单",
+      "title": "2026 年度 12 佳亚洲电影榜：李沧东、滨口龙介、金马最佳齐上榜",
+      "summary": "涵盖韩片《Possible Love》（全度妍主演）、滨口龙介新作《All of a Sudden》、日本怪兽大片《哥斯拉：负零》以及台湾金马最佳剧情片《We Are Born Good》，年底补片直接照单看。",
+      "tags": [
+        "电影片单",
+        "韩影/日影",
+        "金马奖"
+      ],
+      "url": "https://www.scmp.com/lifestyle/entertainment/article/3378603/12-best-asian-films-2026-ranked-hope-all-sudden-and-possible-love",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/18/674a1013-3d37-44cb-8d13-50edc5c101b0_cc54b5cd.jpg?itok=IWwzYNeZ&v=1797581675"
+    },
+    {
+      "id": "yt-11-asian-dramas-dec-2026",
+      "topic": "drama",
+      "platform": "YouTube",
+      "source": "YouTube · 亚洲剧推荐",
+      "date": "2026-12-09",
+      "duration": "新剧盘点",
+      "title": "2026 年 12 月必看 11 部新上亚洲剧（韩剧 / 日剧 / 台剧 / 陆剧）",
+      "summary": "一口气梳理年底开播的新剧看点、题材风格与冷门佳作，覆盖韩剧、日剧与台湾剧，适合周末片荒时快速挑剧。",
+      "tags": [
+        "韩剧",
+        "日剧",
+        "台剧"
+      ],
+      "url": "https://www.youtube.com/watch?v=uXW5in5S6ZQ",
+      "image": "https://i.ytimg.com/vi/uXW5in5S6ZQ/hqdefault.jpg"
+    },
+    {
+      "id": "soompi-tvn-2027-lineup",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi · 韩剧快讯",
+      "date": "2026-12-24",
+      "duration": "新剧前瞻",
+      "title": "tvN 公布 2027 重磅韩剧片单：车胜元、金宣虎、全度妍、徐仁国回归",
+      "summary": "包括 1 月初开播的特工搭档新剧、金宣虎与金允石合作新剧、全度妍与朴海秀主演的 3 月新作等，开年追剧日历提前码住。",
+      "tags": [
+        "韩剧",
+        "tvN",
+        "2027片单"
+      ],
+      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
+    },
+    {
+      "id": "variety-hbo-2027-slate",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Variety · 美英剧",
+      "date": "2026-12-17",
+      "duration": "档期汇总",
+      "title": "HBO Max 2027 重磅美剧英剧片单：《哈利波特》剧版、《白莲花度假村》等",
+      "summary": "梳理 HBO 圣诞重磅上线剧版《哈利·波特与魔法石》及 2027 即将回归的《匹兹堡医护前线》《七王国的骑士》《白莲花度假村》等旗舰剧集。",
+      "tags": [
+        "美剧",
+        "英剧",
+        "HBO"
+      ],
+      "url": "https://au.variety.com/2026/tv/news/hbo-max-expands-australian-reach-with-youtube-partnership-43755/"
+    },
+    {
+      "id": "scmp-hk-films-2026",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "SCMP · 华语电影",
+      "date": "2026-12-23",
+      "duration": "年度盘点",
+      "title": "2026 年上映港片口碑全排名：哪些值得一看？",
+      "summary": "逐部点评今年港产电影的亮点与遗憾，包含《Cold War 1994》《Night King》等年度话题作，喜欢华语电影可以收藏参考。",
+      "tags": [
+        "华语电影",
+        "年度榜单"
+      ],
+      "url": "https://www.scmp.com/lifestyle/entertainment/article/3379083/hong-kong-films-released-2026-ranked-worst-best"
+    },
+    {
       "id": "rss-a5afb46d3620",
       "topic": "ai",
       "platform": "科技资讯",

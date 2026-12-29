@@ -1,8 +1,44 @@
 {
   "schedule_note": "每天 UTC 01:00（北京时间 09:00）由 GitHub Actions 自动抓取并更新",
   "max_items_per_feed": 4,
-  "max_total_items": 60,
+  "max_total_items": 72,
   "feeds": [
+    {
+      "name": "YouTube · Netflix 预告",
+      "topic": "drama",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWOA1ZGywLbqmigxE4Qlvuw"
+    },
+    {
+      "name": "Variety (美英剧与电影)",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "url": "https://variety.com/feed/"
+    },
+    {
+      "name": "IndieWire (电影与精品剧)",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "url": "https://www.indiewire.com/feed/"
+    },
+    {
+      "name": "Collider (追剧与影评)",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "url": "https://collider.com/feed/"
+    },
+    {
+      "name": "Soompi (韩剧与日韩娱乐)",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "url": "https://www.soompi.com/feed"
+    },
+    {
+      "name": "SCMP 影视与亚洲电影",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "url": "https://www.scmp.com/rss/318218/feed"
+    },
     {
       "name": "Hacker News 精选",
       "topic": "ai",
@@ -14,6 +50,12 @@
       "topic": "ai",
       "platform": "科技资讯",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "name": "YouTube · Fireship",
+      "topic": "ai",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA"
     },
     {
       "name": "Smashing Magazine",
@@ -34,6 +76,12 @@
       "url": "https://www.producthunt.com/feed"
     },
     {
+      "name": "YouTube · DesignCourse",
+      "topic": "ui",
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyRiMvfUNMA1UPlDPzG5Ow"
+    },
+    {
       "name": "ArchDaily (空间与建筑)",
       "topic": "design",
       "platform": "设计媒体",
@@ -46,13 +94,7 @@
       "url": "https://www.dezeen.com/feed/"
     },
     {
-      "name": "Harvard Business Review",
-      "topic": "business",
-      "platform": "科技资讯",
-      "url": "https://hbr.org/resources/pdfs/comm/rss/feed.xml"
-    },
-    {
-      "name": "36氪",
+      "name": "36氪 (商业与科技)",
       "topic": "business",
       "platform": "科技资讯",
       "url": "https://36kr.com/feed"
@@ -68,18 +110,6 @@
       "topic": "politics",
       "platform": "国际新闻",
       "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"
-    },
-    {
-      "name": "YouTube · Fireship",
-      "topic": "ai",
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA"
-    },
-    {
-      "name": "YouTube · DesignCourse",
-      "topic": "ui",
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVyRiMvfUNMA1UPlDPzG5Ow"
     }
   ]
 }
