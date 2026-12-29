@@ -1,23 +1,28 @@
 {
   "issue": 1,
   "updated_date": "2026-12-29",
-  "updated_at": "2026-12-29 21:33 CST",
+  "updated_at": "2026-12-29 21:57 CST",
   "ok_sources": [
+    "YouTube · Netflix 预告",
+    "Variety (美英剧与电影)",
+    "IndieWire (电影与精品剧)",
+    "Collider (追剧与影评)",
+    "Soompi (韩剧与日韩娱乐)",
+    "SCMP 影视与亚洲电影",
+    "Hacker News 精选",
     "TechCrunch AI",
+    "YouTube · Fireship",
     "Smashing Magazine",
     "Codrops (交互与动效)",
     "Product Hunt",
+    "YouTube · DesignCourse",
     "ArchDaily (空间与建筑)",
     "Dezeen (设计灵感)",
     "SCMP 中国动态",
-    "BBC 中文",
-    "YouTube · Fireship",
-    "YouTube · DesignCourse"
+    "BBC 中文"
   ],
   "failed_sources": [
-    "Hacker News 精选",
-    "Harvard Business Review",
-    "36氪"
+    "36氪 (商业与科技)"
   ],
   "digest": [
     {
@@ -35,85 +40,292 @@
   ],
   "items": [
     {
-      "id": "scmp-best-asian-films-2026",
+      "id": "rss-bf994c2a98d2",
       "topic": "drama",
       "platform": "影视资讯",
-      "source": "SCMP · 影评年度榜",
-      "date": "2026-12-21",
-      "duration": "年度片单",
-      "title": "2026 年度 12 佳亚洲电影榜：李沧东、滨口龙介、金马最佳齐上榜",
-      "summary": "涵盖韩片《Possible Love》（全度妍主演）、滨口龙介新作《All of a Sudden》、日本怪兽大片《哥斯拉：负零》以及台湾金马最佳剧情片《We Are Born Good》，年底补片直接照单看。",
+      "source": "Variety (美英剧与电影)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+      "summary": "“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab…",
       "tags": [
-        "电影片单",
-        "韩影/日影",
-        "金马奖"
+        "影视资讯"
       ],
-      "url": "https://www.scmp.com/lifestyle/entertainment/article/3378603/12-best-asian-films-2026-ranked-hope-all-sudden-and-possible-love",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/18/674a1013-3d37-44cb-8d13-50edc5c101b0_cc54b5cd.jpg?itok=IWwzYNeZ&v=1797581675"
+      "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Andrea-Alvarez-in-Mother-of-Sugar.jpg"
     },
     {
-      "id": "yt-11-asian-dramas-dec-2026",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · 亚洲剧推荐",
-      "date": "2026-12-09",
-      "duration": "新剧盘点",
-      "title": "2026 年 12 月必看 11 部新上亚洲剧（韩剧 / 日剧 / 台剧 / 陆剧）",
-      "summary": "一口气梳理年底开播的新剧看点、题材风格与冷门佳作，覆盖韩剧、日剧与台湾剧，适合周末片荒时快速挑剧。",
-      "tags": [
-        "韩剧",
-        "日剧",
-        "台剧"
-      ],
-      "url": "https://www.youtube.com/watch?v=uXW5in5S6ZQ",
-      "image": "https://i.ytimg.com/vi/uXW5in5S6ZQ/hqdefault.jpg"
-    },
-    {
-      "id": "soompi-tvn-2027-lineup",
+      "id": "rss-4a1f1a3e9cb3",
       "topic": "drama",
       "platform": "影视资讯",
-      "source": "Soompi · 韩剧快讯",
-      "date": "2026-12-24",
-      "duration": "新剧前瞻",
-      "title": "tvN 公布 2027 重磅韩剧片单：车胜元、金宣虎、全度妍、徐仁国回归",
-      "summary": "包括 1 月初开播的特工搭档新剧、金宣虎与金允石合作新剧、全度妍与朴海秀主演的 3 月新作等，开年追剧日历提前码住。",
+      "source": "Variety (美英剧与电影)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
+      "summary": "Michael Sirow (“The Wrath of Becky,” “Best Pancakes in the County”) and Tennyson Crowe (“The Get Out,” “The Last Druid”) have joined upcoming sci-fi action thri…",
       "tags": [
-        "韩剧",
-        "tvN",
-        "2027片单"
+        "影视资讯"
       ],
-      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
+      "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Sirow-Crowe.jpg"
     },
     {
-      "id": "variety-hbo-2027-slate",
+      "id": "rss-080c477ac40b",
       "topic": "drama",
       "platform": "影视资讯",
-      "source": "Variety · 美英剧",
-      "date": "2026-12-17",
-      "duration": "档期汇总",
-      "title": "HBO Max 2027 重磅美剧英剧片单：《哈利波特》剧版、《白莲花度假村》等",
-      "summary": "梳理 HBO 圣诞重磅上线剧版《哈利·波特与魔法石》及 2027 即将回归的《匹兹堡医护前线》《七王国的骑士》《白莲花度假村》等旗舰剧集。",
+      "source": "Variety (美英剧与电影)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+      "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The…",
       "tags": [
-        "美剧",
-        "英剧",
-        "HBO"
+        "影视资讯"
       ],
-      "url": "https://au.variety.com/2026/tv/news/hbo-max-expands-australian-reach-with-youtube-partnership-43755/"
+      "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Abbass-Asir.jpg"
     },
     {
-      "id": "scmp-hk-films-2026",
+      "id": "rss-176b3fc285d4",
       "topic": "drama",
       "platform": "影视资讯",
-      "source": "SCMP · 华语电影",
-      "date": "2026-12-23",
-      "duration": "年度盘点",
-      "title": "2026 年上映港片口碑全排名：哪些值得一看？",
-      "summary": "逐部点评今年港产电影的亮点与遗憾，包含《Cold War 1994》《Night King》等年度话题作，喜欢华语电影可以收藏参考。",
+      "source": "Variety (美英剧与电影)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
+      "summary": "At Macaulay Culkin’s Walk of Fame ceremony in December 2023, Catherine O’Hara delivered an emotional speech praising her “Home Alone” co-star. “Thank you for in…",
       "tags": [
-        "华语电影",
-        "年度榜单"
+        "影视资讯"
       ],
-      "url": "https://www.scmp.com/lifestyle/entertainment/article/3379083/hong-kong-films-released-2026-ranked-worst-best"
+      "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Macaulay-Culkin-Honored-with-Star-on-The-Hollywood-Walk-of-Fame-1000.jpg"
+    },
+    {
+      "id": "rss-c144d4081a64",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development",
+      "summary": "Exclusive: The veteran executive had been at the company for nearly 10 years, starting as a founding member of its team.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/"
+    },
+    {
+      "id": "rss-4c80152e1897",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim",
+      "summary": "Sony Music Entertainment Japan took down the fan-made film, which covered manga chapters set to be explored in upcoming theatrical films.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/"
+    },
+    {
+      "id": "rss-20485aac450e",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026",
+      "summary": "The Marvel mash-up needed just 10 days to pass up Christopher Nolan's epic in North America.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/"
+    },
+    {
+      "id": "rss-ebe0b999144b",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "‘Artificial’ and ‘The Debut’ Highlight a Different Way Box Office Success Impacts the Awards Race",
+      "summary": "For awards contenders, a high per-screen average at the box office can translate into an over-performance on Oscar nominations morning.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/"
+    },
+    {
+      "id": "rss-280c8cd86695",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Collider (追剧与影评)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Margaret Qualley’s (Very) R-Rated Movie Is Officially Leaving Hulu",
+      "summary": "Margaret Qualley’s critically acclaimed R-rated body horror movie, Substance, is leaving streaming soon.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://collider.com/substance-hulu-streaming-exit-january-1/",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-substance-margaret-qualley.jpg"
+    },
+    {
+      "id": "rss-58a7bceb36d2",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Collider (追剧与影评)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Amanda Seyfried’s Very R-Rated Cult Masterpiece Is Officially Coming to Paramount+",
+      "summary": "Amanda Seyfried’s cult classic masterpiece with Megan Fox is officially coming to streaming soon.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://collider.com/jennifers-body-paramount-plus-streaming-date-january-1/",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jennifer-s-body-amanda-seyfried.jpg"
+    },
+    {
+      "id": "rss-d7e0efa15571",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Collider (追剧与影评)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "5 Action Thriller Books Better Than Lee Child’s ‘Reacher’",
+      "summary": "The Reacher novels are some of the most popular action thrillers around, but the genre has plenty of options that are even better.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://collider.com/action-thriller-books-better-than-reacher/",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/img_7523-1.jpg"
+    },
+    {
+      "id": "rss-99dc72e69835",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Collider (追剧与影评)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "‘Hogwarts Legacy 2’ Has a Major Connection to HBO’s ‘Harry Potter’ Reboot",
+      "summary": "HBO’s Harry Potter series has a surprising connection to Hogwarts Legacy 2, with Warner Bros. coordinating story elements between both projects.",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://collider.com/harry-potter-hbo-hogwarts-legacy-2-story-connection/",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/hogwarts-legacy.jpg"
+    },
+    {
+      "id": "rss-60232afa7403",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi (韩剧与日韩娱乐)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Yoo Jae Myung Is A Gruff But Warmhearted Village Protector In New Film “Seeking The King”",
+      "summary": "The upcoming film “Seeking the King” has unveiled new stills of Yoo Jae Myung in character! “Seeking the King” is a sci-fi film that follows the adventures of m…",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.soompi.com/article/1901275wpp/yoo-jae-myung-is-a-gruff-but-warmhearted-village-protector-in-new-film-seeking-the-king"
+    },
+    {
+      "id": "rss-e9f1d0e8b4ac",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi (韩剧与日韩娱乐)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "“Sword & Silence” Shares Behind-The-Scenes Photos Of Lee Hyun Wook, Jang Hyuk, Kim Kang Woo, And More",
+      "summary": "KBS2’s historical epic “Sword & Silence” has shared a glimpse of its stars behind the scenes of filming! Directed by Kim Yeong Jo of “Hwarang: The Poet Warrior…",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.soompi.com/article/1900989wpp/sword-silence-shares-behind-the-scenes-photos-of-lee-hyun-wook-jang-hyuk-kim-kang-woo-and-more"
+    },
+    {
+      "id": "rss-697a00b7ba26",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi (韩剧与日韩娱乐)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Kim Hye Soo, Lee Je Hoon, And Ahn Jae Hong Share Closing Remarks Following “Signal: Part 2” Finale",
+      "summary": "“Signal: Part 2” has come to a successful close! Starring Kim Hye Soo, Lee Je Hoon, Ahn Jae Hong, and Cho Jin Woong, “Signal: Part 2” is the long-awaited second…",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.soompi.com/article/1901210wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-share-closing-remarks-following-signal-part-2-finale"
+    },
+    {
+      "id": "rss-86d18b58643a",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi (韩剧与日韩娱乐)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "3 Points To Look Forward To In “Culinary Class Wars 3”",
+      "summary": "With its premiere just around the corner, the upcoming third season of “Culinary Class Wars” has shared three key points to look forward to! “Culinary Class War…",
+      "tags": [
+        "影视资讯"
+      ],
+      "url": "https://www.soompi.com/article/1901143wpp/3-points-to-look-forward-to-in-culinary-class-wars-3"
+    },
+    {
+      "id": "rss-3c3a2a6cb5dc",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "summary": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 19 # Comments: 4",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "id": "rss-cd103dbeb6bf",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+      "id": "rss-711573dcb633",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinat…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "id": "rss-ae13f8f54bb8",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
     },
     {
       "id": "rss-a5afb46d3620",
@@ -169,7 +381,8 @@
       "tags": [
         "设计媒体"
       ],
-      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "image": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
     },
     {
       "id": "rss-422a5deeba67",
@@ -239,7 +452,8 @@
       "tags": [
         "设计媒体"
       ],
-      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/"
+      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/france-farmhouse-renovation-dusapin-associates-architectes-sq_dezeen_2364_col_0-1024x1024.jpg"
     },
     {
       "id": "rss-cc04c2b69a56",
@@ -253,7 +467,8 @@
       "tags": [
         "设计媒体"
       ],
-      "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/"
+      "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/made-by-insects-ori-orisun-merhav-design_dezeen_2364_sq-1024x1024.jpg"
     },
     {
       "id": "rss-dba90642c01a",
@@ -267,7 +482,8 @@
       "tags": [
         "设计媒体"
       ],
-      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/"
+      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg"
     },
     {
       "id": "rss-fadaa466c3e6",
@@ -281,7 +497,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/b7670465-bb22-4cf3-a728-5d5228eaa0e6_3bdb3e85.jpg?itok=5a0xG-Gi&v=1798529289"
     },
     {
       "id": "rss-06feb3f6beba",
@@ -295,7 +512,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china"
+      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/5446b463-31cc-4a95-9d86-628cfb2036b3_864a6e1f.jpg?itok=nW_M0Zaw&v=1798544012"
     },
     {
       "id": "rss-72d7f6f7cf08",
@@ -309,7 +527,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite"
+      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/db0589f4-05c9-4390-9098-ca71150d5b8e_5ea70e9c.jpg?itok=RlceoRRa&v=1798537400"
     },
     {
       "id": "rss-64b718591e8f",
@@ -323,7 +542,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence"
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/c9c3f20b-6902-47c9-8f77-66d7b83c0acc_7be9e314.jpg?itok=LLKAN9Gy&v=1797500977"
     },
     {
       "id": "rss-3b13e79d8e29",
@@ -337,7 +557,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
     },
     {
       "id": "rss-1d4604d2754b",
@@ -351,7 +572,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
     },
     {
       "id": "rss-73ff08e70628",
@@ -365,7 +587,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
     },
     {
       "id": "rss-1e4cf4606b4d",
@@ -379,7 +602,8 @@
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e215/live/cf7d7980-033a-11f2-b86e-07ac77ba2ecb.jpg"
     },
     {
       "id": "aa-china-ai-cyber",
@@ -442,6 +666,49 @@
       "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/"
     },
     {
+      "id": "rss-f3bf27f67aa0",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Nuko",
+      "summary": "AI-friendly browser-based motion design tool Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/nuko"
+    },
+    {
+      "id": "rss-c30d718757c1",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Stint Browser",
+      "summary": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/stint"
+    },
+    {
+      "id": "rss-a32bbd3728fc",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+      "summary": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg"
+    },
+    {
       "id": "rss-a019819d32d3",
       "topic": "ui",
       "platform": "设计媒体",
@@ -470,20 +737,6 @@
       "url": "https://www.producthunt.com/products/nvidia"
     },
     {
-      "id": "rss-a32bbd3728fc",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "Dezeen (设计灵感)",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
-      "summary": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/"
-    },
-    {
       "id": "yt-copilot-selftest",
       "topic": "ai",
       "platform": "YouTube",
@@ -497,7 +750,8 @@
         "内部工具",
         "自动化测试"
       ],
-      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E"
+      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E",
+      "image": "https://i.ytimg.com/vi/lXG4i35W9-E/hqdefault.jpg"
     },
     {
       "id": "wallpaper-oppo-photo",
@@ -562,6 +816,66 @@
       "url": "https://www.producthunt.com/products/dinghy-2"
     },
     {
+      "id": "rss-6a8deb70fb14",
+      "topic": "drama",
+      "platform": "YouTube",
+      "source": "YouTube · Netflix 预告",
+      "date": "2026-12-26",
+      "duration": "视频更新",
+      "title": "BILLS WIN FOR CHRISTMAS",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/shorts/a8ct-bnEH-Y",
+      "image": "https://i2.ytimg.com/vi/a8ct-bnEH-Y/hqdefault.jpg"
+    },
+    {
+      "id": "rss-2caa20145b86",
+      "topic": "drama",
+      "platform": "YouTube",
+      "source": "YouTube · Netflix 预告",
+      "date": "2026-12-26",
+      "duration": "视频更新",
+      "title": "stress level: josh allen",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/shorts/S8JXVDVQFsE",
+      "image": "https://i4.ytimg.com/vi/S8JXVDVQFsE/hqdefault.jpg"
+    },
+    {
+      "id": "rss-74202cd639ed",
+      "topic": "drama",
+      "platform": "YouTube",
+      "source": "YouTube · Netflix 预告",
+      "date": "2026-12-25",
+      "duration": "视频更新",
+      "title": "Ben Johnson knew what you wanted for Christmas. NFL Christmas Gameday is LIVE on Netflix!",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/shorts/kBH4PPZfP0U",
+      "image": "https://i4.ytimg.com/vi/kBH4PPZfP0U/hqdefault.jpg"
+    },
+    {
+      "id": "rss-5f577cfd4f55",
+      "topic": "drama",
+      "platform": "YouTube",
+      "source": "YouTube · Netflix 预告",
+      "date": "2026-12-25",
+      "duration": "视频更新",
+      "title": "NFL Christmas Gameday gifts for DA BEARS 🎁",
+      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/shorts/sIh6v3y9mPY",
+      "image": "https://i4.ytimg.com/vi/sIh6v3y9mPY/hqdefault.jpg"
+    },
+    {
       "id": "rss-3f1f05aa9080",
       "topic": "ui",
       "platform": "设计媒体",
@@ -588,6 +902,22 @@
         "设计媒体"
       ],
       "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/"
+    },
+    {
+      "id": "soompi-tvn-2027-lineup",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "Soompi · 韩剧快讯",
+      "date": "2026-12-24",
+      "duration": "新剧前瞻",
+      "title": "tvN 公布 2027 重磅韩剧片单：车胜元、金宣虎、全度妍、徐仁国回归",
+      "summary": "包括 1 月初开播的特工搭档新剧、金宣虎与金允石合作新剧、全度妍与朴海秀主演的 3 月新作等，开年追剧日历提前码住。",
+      "tags": [
+        "韩剧",
+        "tvN",
+        "2027片单"
+      ],
+      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
     },
     {
       "id": "rss-dec6fb6c3dbc",
@@ -618,18 +948,19 @@
       "url": "https://tympanus.net/codrops/2026/12/22/the-spark/"
     },
     {
-      "id": "rss-c1aa7547044a",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Smashing Magazine",
-      "date": "2026-12-22",
-      "duration": "RSS 订阅",
-      "title": "Designing AI Recommendations Users Can Own",
-      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article intr…",
+      "id": "scmp-hk-films-2026",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "SCMP · 华语电影",
+      "date": "2026-12-23",
+      "duration": "年度盘点",
+      "title": "2026 年上映港片口碑全排名：哪些值得一看？",
+      "summary": "逐部点评今年港产电影的亮点与遗憾，包含《Cold War 1994》《Night King》等年度话题作，喜欢华语电影可以收藏参考。",
       "tags": [
-        "设计媒体"
+        "华语电影",
+        "年度榜单"
       ],
-      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+      "url": "https://www.scmp.com/lifestyle/entertainment/article/3379083/hong-kong-films-released-2026-ranked-worst-best"
     },
     {
       "id": "rss-f7ff187811a4",
@@ -643,7 +974,51 @@
       "tags": [
         "YouTube"
       ],
-      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "image": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg"
+    },
+    {
+      "id": "rss-c1aa7547044a",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-22",
+      "duration": "RSS 订阅",
+      "title": "Designing AI Recommendations Users Can Own",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article intr…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "image": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+    },
+    {
+      "id": "rss-a7334e18c269",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-22",
+      "duration": "RSS 订阅",
+      "title": "MiniArtisan",
+      "summary": "Design laser cut book nooks & wooden models Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/miniartisan"
+    },
+    {
+      "id": "rss-b9d6c30c4de1",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-22",
+      "duration": "RSS 订阅",
+      "title": "Poolside Desktop Assistant",
+      "summary": "Run multiple coding agents on macOS Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/poolside"
     },
     {
       "id": "yt-12-ai-workflows",
@@ -659,7 +1034,8 @@
         "n8n",
         "成本评估"
       ],
-      "url": "https://www.youtube.com/watch?v=w5GxaufLnoU"
+      "url": "https://www.youtube.com/watch?v=w5GxaufLnoU",
+      "image": "https://i.ytimg.com/vi/w5GxaufLnoU/hqdefault.jpg"
     },
     {
       "id": "yt-fintech-founders",
@@ -675,7 +1051,8 @@
         "流程重构",
         "竞争壁垒"
       ],
-      "url": "https://www.youtube.com/watch?v=RUgfIcx98Ic"
+      "url": "https://www.youtube.com/watch?v=RUgfIcx98Ic",
+      "image": "https://i.ytimg.com/vi/RUgfIcx98Ic/hqdefault.jpg"
     },
     {
       "id": "rss-f4d2d702a39f",
@@ -689,7 +1066,25 @@
       "tags": [
         "YouTube"
       ],
-      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
+      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+      "image": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg"
+    },
+    {
+      "id": "scmp-best-asian-films-2026",
+      "topic": "drama",
+      "platform": "影视资讯",
+      "source": "SCMP · 影评年度榜",
+      "date": "2026-12-21",
+      "duration": "年度片单",
+      "title": "2026 年度 12 佳亚洲电影榜：李沧东、滨口龙介、金马最佳齐上榜",
+      "summary": "涵盖韩片《Possible Love》（全度妍主演）、滨口龙介新作《All of a Sudden》、日本怪兽大片《哥斯拉：负零》以及台湾金马最佳剧情片《We Are Born Good》，年底补片直接照单看。",
+      "tags": [
+        "电影片单",
+        "韩影/日影",
+        "金马奖"
+      ],
+      "url": "https://www.scmp.com/lifestyle/entertainment/article/3378603/12-best-asian-films-2026-ranked-hope-all-sudden-and-possible-love",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/18/674a1013-3d37-44cb-8d13-50edc5c101b0_cc54b5cd.jpg?itok=IWwzYNeZ&v=1797581675"
     },
     {
       "id": "anthropic-ai-research",
@@ -705,278 +1100,6 @@
         "行业趋势"
       ],
       "url": "https://www.anthropic.com/research/ai-changing-ai-research"
-    },
-    {
-      "id": "awwwards-microinteractions",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Awwwards",
-      "date": "2026-12-20",
-      "duration": "灵感图库",
-      "title": "2026 年末精选：微交互（Microinteractions）标杆网页合集",
-      "summary": "汇聚近期获奖网站中的细腻悬停反馈、滚动联动与转场小细节，休息时翻几分钟就很容易找到可复用到自家网页的小巧思。",
-      "tags": [
-        "微交互",
-        "动效灵感",
-        "网页设计"
-      ],
-      "url": "https://www.awwwards.com/websites/microinteractions/"
-    },
-    {
-      "id": "ph-3d-animation-2026",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-19",
-      "duration": "工具榜单",
-      "title": "3D 与动效小工具口碑榜：Jitter、Spline、LottieFiles 等",
-      "summary": "整理了社区高评分的网页动效与轻量 3D 工具，包括 Jitter（快速做产品动效视频）、Lottielab（交互状态机动画）与 Recraft 平面生成。",
-      "tags": [
-        "动效工具",
-        "小工具",
-        "3D"
-      ],
-      "url": "https://www.producthunt.com/categories/3d-animation"
-    },
-    {
-      "id": "archdaily-interior-2026",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "ArchDaily",
-      "date": "2026-12-19",
-      "duration": "空间回顾",
-      "title": "不止于“完工那一刻”：2026 室内设计的 5 条核心脉络",
-      "summary": "讨论空间美学如何从拍照好看转向“经得起时间使用与变化”：克制色调、自然材质、柔和光线以及灵活可变的功能分区。",
-      "tags": [
-        "空间美学",
-        "室内设计",
-        "材质"
-      ],
-      "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026"
-    },
-    {
-      "id": "rss-e53d259b9224",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · Fireship",
-      "date": "2026-12-18",
-      "duration": "视频更新",
-      "title": "Computers have 11 years left to learn how to count...",
-      "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
-    },
-    {
-      "id": "yt-n8n-founder",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · Nate Herk",
-      "date": "2026-12-18",
-      "duration": "深度访谈",
-      "title": "n8n 创始人谈：为什么传统死板的工作流正在失效？",
-      "summary": "探讨工作流如何从固定连线转向“出错可自检、可自愈”的智能体架构，视角非常贴近真实企业落地自动化时的痛点。",
-      "tags": [
-        "趋势洞察",
-        "智能体",
-        "工作流"
-      ],
-      "url": "https://www.youtube.com/watch?v=DjeNKby4peY"
-    },
-    {
-      "id": "hellogrowth-ai-biz",
-      "topic": "business",
-      "platform": "科技资讯",
-      "source": "HelloGrowth",
-      "date": "2026-12-18",
-      "duration": "商业简报",
-      "title": "2026 年 12 月 AI 商业动态时间线：对企业意味着什么？",
-      "summary": "浓缩本月主流办公与 AI 产品变化（跨应用协作、对话与工作流合并等），从老板和团队负责人角度拆解哪些变化值得跟进、哪些只需观望。",
-      "tags": [
-        "商业趋势",
-        "AI 落地",
-        "组织效率"
-      ],
-      "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
-    },
-    {
-      "id": "rss-79e9f19661a0",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Smashing Magazine",
-      "date": "2026-12-17",
-      "duration": "RSS 订阅",
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
-    },
-    {
-      "id": "yt-5-free-ai",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · 效率实测",
-      "date": "2026-12-17",
-      "duration": "实操清单",
-      "title": "5 个免费自动化日常繁琐工作的 AI 流程（避坑版）",
-      "summary": "逐一实测无隐藏收费门槛的日常办公 AI 工作流，并指出其中 1 个看似省事其实容易踩坑的常见做法。",
-      "tags": [
-        "免费工具",
-        "办公效率",
-        "避坑"
-      ],
-      "url": "https://www.youtube.com/watch?v=RJciX-LrcD8"
-    },
-    {
-      "id": "pinterest-predicts-2027",
-      "topic": "design",
-      "platform": "Pinterest",
-      "source": "Pinterest Newsroom",
-      "date": "2026-12-17",
-      "duration": "年度报告",
-      "title": "Pinterest Predicts™ 2027：下一年的审美与生活方式趋势",
-      "summary": "基于平台搜索数据预测的年度趋势报告，强调“模拟/线下社交空间”“去数字疲惫的手作感”与更有辨识度的视觉色彩语言。",
-      "tags": [
-        "Pinterest",
-        "年度趋势",
-        "视觉审美"
-      ],
-      "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/"
-    },
-    {
-      "id": "rss-8d8b41273260",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · Fireship",
-      "date": "2026-12-16",
-      "duration": "视频更新",
-      "title": "Jensen's worst month just got even worse...",
-      "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtool…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo"
-    },
-    {
-      "id": "rss-57ec1dc4f00e",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Smashing Magazine",
-      "date": "2026-12-15",
-      "duration": "RSS 订阅",
-      "title": "Debugging Mobile Applications On Real Devices",
-      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
-    },
-    {
-      "id": "framer-mcp-inspiration",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Framer Blog",
-      "date": "2026-12-15",
-      "duration": "灵感专题",
-      "title": "Framer 创意合集：AI 设计代理、MCP 与悬停动效案例",
-      "summary": "包含团队如何把 MCP、Slack 代理接入网站管理流程，以及 12 种提升转化与质感的 hover 动效与排版组件示例。",
-      "tags": [
-        "Framer",
-        "MCP",
-        "网页排版"
-      ],
-      "url": "https://www.framer.com/blog/inspiration"
-    },
-    {
-      "id": "smashing-ui-liquid-glass",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Smashing Magazine",
-      "date": "2026-12-11",
-      "duration": "UI 专栏",
-      "title": "超越扁平化：从玻璃拟态、Liquid Glass 到高交互体验",
-      "summary": "梳理从拟物、扁平、新拟态到 Liquid Glass 的演进逻辑，并分析不同质感风格在可用性、信息层级和无障碍体验上的组合方案。",
-      "tags": [
-        "UI 趋势",
-        "Liquid Glass",
-        "可用性"
-      ],
-      "url": "https://www.smashingmagazine.com/category/ui/"
-    },
-    {
-      "id": "yt-trust-revenue",
-      "topic": "business",
-      "platform": "YouTube",
-      "source": "YouTube · UNBOUND 2026",
-      "date": "2026-10-15",
-      "duration": "管理演讲",
-      "title": "如何建立真正能带来营收的客户信任？",
-      "summary": "核心观点直白：明确说出“我是谁、我不服务谁”，把口碑案例透明化，让企业在信息过载的时代成为客户首选的可靠来源。",
-      "tags": [
-        "B2B 增长",
-        "品牌信任",
-        "管理演讲"
-      ],
-      "url": "https://www.youtube.com/watch?v=SFfan-wNDh8"
-    },
-    {
-      "id": "rss-52566a7b73ba",
-      "topic": "ui",
-      "platform": "YouTube",
-      "source": "YouTube · DesignCourse",
-      "date": "2026-10-12",
-      "duration": "视频更新",
-      "title": "FAST Video Voice Dubbing in Multiple Languages with ElevenCreative",
-      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- The best use of AI in content creation isn't doing it all for you. It's fix…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=plM_uqendqM"
-    },
-    {
-      "id": "rss-31cf1e57fdd0",
-      "topic": "ui",
-      "platform": "YouTube",
-      "source": "YouTube · DesignCourse",
-      "date": "2026-10-11",
-      "duration": "视频更新",
-      "title": "Full Control AI Video Editing with Elevenlabs Studio V4",
-      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- I just added SPEEDPOOL to FusionCue, my live ball-tracking projection app f…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=FAYQieRN5BY"
-    },
-    {
-      "id": "rss-6cb5f704edb1",
-      "topic": "ui",
-      "platform": "YouTube",
-      "source": "YouTube · DesignCourse",
-      "date": "2026-09-14",
-      "duration": "视频更新",
-      "title": "Elevenlabs MCP + Claude is the Ultimate Creative Unlock",
-      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- Hey all, today I'm showing you exactly how I've used the Elevenlabs MCP ser…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=SdumUqJ3EN0"
-    },
-    {
-      "id": "rss-c313ec07e015",
-      "topic": "ui",
-      "platform": "YouTube",
-      "source": "YouTube · DesignCourse",
-      "date": "2026-07-29",
-      "duration": "视频更新",
-      "title": "Demo video of my most ambitious product",
-      "summary": "Hey all, I wanted to share what has consumed most of my life this year. I'm very close to release, the discord server I've setup has nearly 60 users in it, many…",
-      "tags": [
-        "YouTube"
-      ],
-      "url": "https://www.youtube.com/watch?v=_UYUAaAfvdA"
     }
   ]
 }
