@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -22,9 +23,77 @@ ROOT = Path(__file__).resolve().parent.parent
 FEEDS_FILE = ROOT / "feeds.json"
 OUT_FILE = ROOT / "data" / "briefing.json"
 
-USER_AGENT = "DailyRadarBot/1.1 (+https://github.com/aziozy/daily-radar)"
+USER_AGENT = "DailyRadarBot/1.2 (+https://github.com/aziozy/daily-radar)"
 IMG_RE = re.compile(r"""<img[^>]+src=["']([^"']+)["']""", re.IGNORECASE)
 YT_ID_RE = re.compile(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})")
+
+GOSSIP_KEYWORDS = (
+    "divorce", "dating", "wedding", "arrest", "lawsuit", "sued", "charged",
+    "scandal", "apologiz", "red carpet", "outfit", "fashion", "makeup",
+    "pregnant", "baby bump", "breakup", "boyfriend", "girlfriend", "feud",
+    "obituary", "dies at", "dead at", "funeral", "sex abuse", "sexual assault",
+    "rape", "extradit", "gayo daejeon", "circle chart", "box office lawsuit",
+    "interview:", "talks about", "responds to", "slams", "claps back",
+    "离婚", "恋情", "绯闻", "红毯", "穿搭", "被捕", "起诉", "道歉", "去世",
+)
+
+UPCOMING_RE = re.compile(
+    r"(trailer|teaser|upcoming|premiere|release date|first look|lineup|slate|"
+    r"coming soon|season \d+ announcement|2027|renewed for|in theaters soon|"
+    r"预告|即将上线|定档|新片单|开播|前瞻)",
+    re.IGNORECASE,
+)
+
+CLASSIC_RE = re.compile(
+    r"(classic|great movie|criterion|retrospective|anniversary|rewatch|"
+    r"throwback|masterpiece|timeless|underrated|hidden gem|forgotten|"
+    r"\b19[2-9]\d\b|\b200\d\b|\b201[0-9]\b|老片|老剧|经典|重温|冷门佳作)",
+    re.IGNORECASE,
+)
+
+
+def is_gossip(title: str, summary: str) -> bool:
+    blob = f"{title} {summary}".lower()
+    return any(kw in blob for kw in GOSSIP_KEYWORDS)
+
+
+def classify_drama(title: str, summary: str) -> str:
+    blob = f"{title} {summary}"
+    if UPCOMING_RE.search(blob):
+        return "即将上线"
+    if CLASSIC_RE.search(blob):
+        return "老片/老剧"
+    return "热映/热播"
+
+
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def is_mostly_chinese(text: str) -> bool:
+    if not text:
+        return True
+    cjk = len(CJK_RE.findall(text))
+    alpha = sum(1 for ch in text if ch.isascii() and ch.isalpha())
+    return cjk >= 4 and cjk >= alpha * 0.25
+
+
+def translate_to_zh(text: str, timeout: int = 8) -> str:
+    text = (text or "").strip()
+    if not text or is_mostly_chinese(text):
+        return text
+    try:
+        q = urllib.parse.quote(text[:500])
+        url = (
+            "https://translate.googleapis.com/translate_a/single"
+            f"?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+        )
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        translated = "".join(part[0] for part in (payload[0] or []) if part and part[0])
+        return translated.strip() or text
+    except Exception:
+        return text
 
 
 def strip_html(raw: str) -> str:
@@ -160,37 +229,66 @@ def parse_feed(xml_bytes: bytes, feed_meta: dict, limit: int) -> list[dict]:
         name_set = set(names)
         return [text_of(ch) for ch in parent if local_name(ch.tag) in name_set and text_of(ch)]
 
+    def build_item(title: str, link: str, raw_blobs: list[str], pub: str, entry: ET.Element, default_dur: str) -> dict | None:
+        desc = raw_blobs[0] if raw_blobs else ""
+        summary_en = short_summary(desc)
+        if feed_meta["topic"] == "drama" and is_gossip(title, summary_en):
+            return None
+
+        subtag = ""
+        tags = [feed_meta["platform"]]
+        if feed_meta["topic"] == "drama":
+            subtag = classify_drama(title, summary_en)
+            tags.append(subtag)
+
+        zh_title = translate_to_zh(title)
+        zh_summary = (
+            translate_to_zh(summary_en)
+            if summary_en
+            else f"来自 {feed_meta['name']} 的最新内容，点击原文查看详情。"
+        )
+
+        image = extract_image(entry, link, raw_blobs)
+        item = {
+            "id": make_id(link),
+            "topic": feed_meta["topic"],
+            "platform": feed_meta["platform"],
+            "source": feed_meta["name"],
+            "date": parse_date(pub),
+            "duration": subtag or default_dur,
+            "title": zh_title,
+            "summary": zh_summary,
+            "tags": tags,
+            "url": link,
+        }
+        if subtag:
+            item["subtag"] = subtag
+        if image:
+            item["image"] = image
+        return item
+
+    scan_cap = limit * 4 if feed_meta["topic"] == "drama" else limit * 2
     root_name = local_name(root.tag)
     if root_name in ("rss", "RDF"):
         entries = [el for el in root.iter() if local_name(el.tag) == "item"]
-        for entry in entries[:limit]:
+        for entry in entries[:scan_cap]:
+            if len(items) >= limit:
+                break
             title = strip_html(child_text(entry, "title"))
             link = child_text(entry, "link")
             if not title or not link:
                 continue
             raw_blobs = all_child_texts(entry, "description", "encoded", "summary", "content")
-            desc = raw_blobs[0] if raw_blobs else ""
             pub = child_text(entry, "pubDate", "date", "updated")
-            image = extract_image(entry, link, raw_blobs)
-            item = {
-                "id": make_id(link),
-                "topic": feed_meta["topic"],
-                "platform": feed_meta["platform"],
-                "source": feed_meta["name"],
-                "date": parse_date(pub),
-                "duration": "RSS 订阅",
-                "title": title,
-                "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新内容，点击原文查看详情。",
-                "tags": [feed_meta["platform"]],
-                "url": link,
-            }
-            if image:
-                item["image"] = image
-            items.append(item)
+            built = build_item(title, link, raw_blobs, pub, entry, "RSS 订阅")
+            if built:
+                items.append(built)
 
     elif root_name == "feed":
         entries = [el for el in root if local_name(el.tag) == "entry"]
-        for entry in entries[:limit]:
+        for entry in entries[:scan_cap]:
+            if len(items) >= limit:
+                break
             title = strip_html(child_text(entry, "title"))
             link = ""
             for ch in entry:
@@ -202,30 +300,16 @@ def parse_feed(xml_bytes: bytes, feed_meta: dict, limit: int) -> list[dict]:
             if not title or not link:
                 continue
             raw_blobs = all_child_texts(entry, "summary", "content")
-            desc = raw_blobs[0] if raw_blobs else ""
-            if not desc:
+            if not raw_blobs:
                 for sub in entry.iter():
                     if local_name(sub.tag) == "description" and text_of(sub):
-                        desc = text_of(sub)
-                        raw_blobs.append(desc)
+                        raw_blobs.append(text_of(sub))
                         break
             pub = child_text(entry, "published", "updated")
-            image = extract_image(entry, link, raw_blobs)
-            item = {
-                "id": make_id(link),
-                "topic": feed_meta["topic"],
-                "platform": feed_meta["platform"],
-                "source": feed_meta["name"],
-                "date": parse_date(pub),
-                "duration": "视频更新" if feed_meta["platform"] == "YouTube" else "RSS 订阅",
-                "title": title,
-                "summary": short_summary(desc) or f"来自 {feed_meta['name']} 的最新更新，点击直达原文。",
-                "tags": [feed_meta["platform"]],
-                "url": link,
-            }
-            if image:
-                item["image"] = image
-            items.append(item)
+            default_dur = "视频更新" if feed_meta["platform"] == "YouTube" else "RSS 订阅"
+            built = build_item(title, link, raw_blobs, pub, entry, default_dur)
+            if built:
+                items.append(built)
 
     return items
 
@@ -268,15 +352,24 @@ def main() -> int:
         print("[warn] no fresh items fetched; keeping existing briefing.json")
         return 0
 
-    # Backfill YouTube thumbnails on any existing items that didn't have images yet
-    existing_items = existing_data.get("items", [])
-    for it in existing_items:
+    # Backfill thumbnails, filter old gossip, and translate any untranslated existing items
+    existing_items = []
+    for it in existing_data.get("items", []):
+        if it.get("topic") == "drama" and is_gossip(it.get("title", ""), it.get("summary", "")):
+            continue
         if not it.get("image"):
             yt_img = youtube_thumb(it.get("url", ""))
             if yt_img:
                 it["image"] = yt_img
+        if it.get("topic") == "drama" and not it.get("subtag"):
+            it["subtag"] = classify_drama(it.get("title", ""), it.get("summary", ""))
+            tags = list(it.get("tags") or [])
+            if it["subtag"] not in tags:
+                tags.append(it["subtag"])
+            it["tags"] = tags
+        existing_items.append(it)
 
-    # Deduplicate by URL, preferring freshly fetched items (so images stay fresh)
+    # Deduplicate by URL, preferring freshly fetched items (so images & translations stay fresh)
     seen: set[str] = set()
     merged: list[dict] = []
     for item in fetched + existing_items:
@@ -288,6 +381,13 @@ def main() -> int:
 
     merged.sort(key=lambda x: x.get("date", ""), reverse=True)
     merged = merged[:max_total]
+
+    # Translate any remaining English items carried over from earlier runs
+    for item in merged:
+        if not is_mostly_chinese(item.get("title", "")):
+            item["title"] = translate_to_zh(item["title"])
+        if not is_mostly_chinese(item.get("summary", "")):
+            item["summary"] = translate_to_zh(item["summary"])
 
     now_cst = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
     issue = int(existing_data.get("issue", 1))

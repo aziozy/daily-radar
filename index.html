@@ -886,6 +886,7 @@
       </div>
 
       <div class="tabs" id="topicTabs"></div>
+      <div class="tabs hidden" id="subTabs" style="margin-top:-6px;"></div>
 
       <div class="toolbar">
         <span id="resultCount">共 0 条</span>
@@ -1121,6 +1122,7 @@
     const state = {
       nav: 'today',
       topic: 'all',
+      subtag: 'all',
       search: '',
       hideRead: false,
       readIds: [],
@@ -1164,7 +1166,7 @@
       if (platform === 'YouTube') return 'yt';
       if (platform === 'Pinterest') return 'pin';
       if (platform === '国际新闻') return 'news';
-      if (platform === '影视资讯') return 'drama';
+      if (platform === '影视资讯' || platform === '影视推荐') return 'drama';
       return '';
     }
 
@@ -1215,9 +1217,31 @@
       document.querySelectorAll('#topicTabs .tab').forEach(btn => {
         btn.addEventListener('click', () => {
           state.topic = btn.dataset.topic;
+          state.subtag = 'all';
           renderFeed();
         });
       });
+
+      const subWrap = document.getElementById('subTabs');
+      if (state.topic === 'drama') {
+        const dramaItems = items.filter(i => i.topic === 'drama');
+        const subs = ['all', '即将上线', '热映/热播', '老片/老剧'];
+        subWrap.classList.remove('hidden');
+        subWrap.innerHTML = subs.map(s => {
+          const label = s === 'all' ? '全部推荐' : s;
+          const cnt = s === 'all' ? dramaItems.length : dramaItems.filter(i => (i.subtag || '') === s).length;
+          return `<button class="tab ${state.subtag === s ? 'active' : ''}" style="padding:5px 12px;font-size:12px" type="button" data-sub="${s}">${label} ${cnt}</button>`;
+        }).join('');
+        subWrap.querySelectorAll('button').forEach(b => {
+          b.addEventListener('click', () => {
+            state.subtag = b.dataset.sub;
+            renderFeed();
+          });
+        });
+      } else {
+        subWrap.classList.add('hidden');
+        subWrap.innerHTML = '';
+      }
     }
 
     function renderFeed() {
@@ -1232,6 +1256,7 @@
 
       const list = base.filter(item => {
         if (state.topic !== 'all' && item.topic !== state.topic) return false;
+        if (state.topic === 'drama' && state.subtag !== 'all' && (item.subtag || '') !== state.subtag) return false;
         if (state.hideRead && state.nav !== 'saved' && state.readIds.includes(item.id)) return false;
         if (q) {
           const hay = (item.title + ' ' + item.summary + ' ' + item.source + ' ' + (item.tags || []).join(' ')).toLowerCase();

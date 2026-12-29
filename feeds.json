@@ -1,8 +1,44 @@
 {
   "schedule_note": "每天 UTC 01:00（北京时间 09:00）由 GitHub Actions 自动抓取并更新",
   "max_items_per_feed": 4,
-  "max_total_items": 72,
+  "max_total_items": 76,
   "feeds": [
+    {
+      "name": "Roger Ebert (经典与新片影评)",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.rogerebert.com/feed"
+    },
+    {
+      "name": "The Guardian 电影推荐",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.theguardian.com/film/rss"
+    },
+    {
+      "name": "The Guardian 剧集推荐",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.theguardian.com/tv-and-radio/rss"
+    },
+    {
+      "name": "FirstShowing (新片预告)",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.firstshowing.net/feed/"
+    },
+    {
+      "name": "IndieWire (电影与精品剧)",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.indiewire.com/feed/"
+    },
+    {
+      "name": "SCMP 影视与亚洲电影",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "url": "https://www.scmp.com/rss/318218/feed"
+    },
     {
       "name": "YouTube · Netflix 预告",
       "topic": "drama",
@@ -10,34 +46,16 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWOA1ZGywLbqmigxE4Qlvuw"
     },
     {
-      "name": "Variety (美英剧与电影)",
+      "name": "YouTube · Apple TV+ 预告",
       "topic": "drama",
-      "platform": "影视资讯",
-      "url": "https://variety.com/feed/"
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1Myj674wRVXB9I4c6Hm5zA"
     },
     {
-      "name": "IndieWire (电影与精品剧)",
+      "name": "YouTube · HBO 预告",
       "topic": "drama",
-      "platform": "影视资讯",
-      "url": "https://www.indiewire.com/feed/"
-    },
-    {
-      "name": "Collider (追剧与影评)",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "url": "https://collider.com/feed/"
-    },
-    {
-      "name": "Soompi (韩剧与日韩娱乐)",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "url": "https://www.soompi.com/feed"
-    },
-    {
-      "name": "SCMP 影视与亚洲电影",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "url": "https://www.scmp.com/rss/318218/feed"
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVTQuK2CaWaTgS3Zrl5Ejzg"
     },
     {
       "name": "Hacker News 精选",

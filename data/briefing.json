@@ -40,64 +40,107 @@
   ],
   "items": [
     {
-      "id": "rss-bf994c2a98d2",
+      "id": "rec-classic-ikiru-1952",
       "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Variety (美英剧与电影)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
-      "summary": "“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab…",
+      "subtag": "老片/老剧",
+      "platform": "影视推荐",
+      "source": "Roger Ebert · 影史经典",
+      "date": "2026-12-28",
+      "duration": "老片/老剧",
+      "title": "经典重温｜黑泽明《生之欲》（1952）：把余生活成一道光",
+      "summary": "一位在市政厅浑浑噩噩工作了三十年的老科长，得知生命所剩无几后，第一次认真追问“人该如何活着”。极其适合在疲惫的周末晚上静下心重看。",
       "tags": [
-        "影视资讯"
+        "老片/老剧",
+        "日本电影",
+        "影史经典"
       ],
-      "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Andrea-Alvarez-in-Mother-of-Sugar.jpg"
+      "url": "https://www.rogerebert.com/reviews/great-movie-ikiru-1952",
+      "image": "https://www.rogerebert.com/wp-content/uploads/2024/03/Ikiru.jpg"
     },
     {
-      "id": "rss-4a1f1a3e9cb3",
+      "id": "rec-classic-yiyi-2000",
       "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Variety (美英剧与电影)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
-      "summary": "Michael Sirow (“The Wrath of Becky,” “Best Pancakes in the County”) and Tennyson Crowe (“The Get Out,” “The Last Druid”) have joined upcoming sci-fi action thri…",
+      "subtag": "老片/老剧",
+      "platform": "影视推荐",
+      "source": "Criterion · 经典片单",
+      "date": "2026-12-27",
+      "duration": "老片/老剧",
+      "title": "经典重温｜杨德昌《一一》（2000）：每个人只能看到一半的真相",
+      "summary": "从台北一个中产家庭的婚礼开始，用祖孙三代人的视角温和却透彻地讲透中年危机、初恋遗憾与日常里的孤独。被全球影评界公认为 21 世纪最佳华语电影之一。",
       "tags": [
-        "影视资讯"
+        "老片/老剧",
+        "台湾电影",
+        "豆瓣高分"
       ],
-      "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Sirow-Crowe.jpg"
+      "url": "https://www.criterion.com/current/posts/429-yi-yi-time-and-space"
     },
     {
-      "id": "rss-080c477ac40b",
+      "id": "rec-now-ebert-top10-2026",
       "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Variety (美英剧与电影)",
+      "subtag": "热映/热播",
+      "platform": "影视推荐",
+      "source": "Roger Ebert · 年度精选",
       "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-      "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The…",
+      "duration": "热映/热播",
+      "title": "片荒必看｜Roger Ebert 2026 年度十佳电影榜",
+      "summary": "含李沧东时隔八年的新作《Possible Love》、滨口龙介《All of a Sudden》、科幻佳作《挽救计划 (Project Hail Mary)》等，按口碑挑片不踩雷。",
       "tags": [
-        "影视资讯"
+        "热映/热播",
+        "年度十佳",
+        "全球电影"
       ],
-      "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Abbass-Asir.jpg"
+      "url": "https://www.rogerebert.com/features/the-ten-best-films-of-2026"
     },
     {
-      "id": "rss-176b3fc285d4",
+      "id": "rec-now-guardian-hidden-tv",
       "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Variety (美英剧与电影)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
-      "summary": "At Macaulay Culkin’s Walk of Fame ceremony in December 2023, Catherine O’Hara delivered an emotional speech praising her “Home Alone” co-star. “Thank you for in…",
+      "subtag": "热映/热播",
+      "platform": "影视推荐",
+      "source": "The Guardian · 遗珠剧单",
+      "date": "2026-12-28",
+      "duration": "热映/热播",
+      "title": "冷门神剧｜2026 你可能错过的宝藏美剧与英剧清单",
+      "summary": "避开铺天盖地的流量剧，专门挖出《Little Bird》《The Four Seasons》《Stick》《La Mesias》等口碑炸裂却宣传低调的高分剧集。",
       "tags": [
-        "影视资讯"
+        "热映/热播",
+        "美剧",
+        "英剧"
       ],
-      "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Macaulay-Culkin-Honored-with-Star-on-The-Hollywood-Walk-of-Fame-1000.jpg"
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026"
+    },
+    {
+      "id": "rec-now-guardian-40-guide",
+      "topic": "drama",
+      "subtag": "热映/热播",
+      "platform": "影视推荐",
+      "source": "The Guardian · 补片指南",
+      "date": "2026-12-26",
+      "duration": "热映/热播",
+      "title": "假日宅家片单：40 部新老高分电影与剧集一次打包",
+      "summary": "把院线热映、流媒体新上线与百看不厌的经典老片混搭整理，覆盖悬疑、剧情、喜剧与家庭题材，休息时翻开就能直接选片。",
+      "tags": [
+        "热映/热播",
+        "新老混搭",
+        "周末片单"
+      ],
+      "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics"
+    },
+    {
+      "id": "rec-upcoming-tvn-2027",
+      "topic": "drama",
+      "subtag": "即将上线",
+      "platform": "影视推荐",
+      "source": "韩剧前瞻 · 2027 片单",
+      "date": "2026-12-24",
+      "duration": "即将上线",
+      "title": "即将上线｜tvN 2027 开年重磅韩剧片单（附题材与档期）",
+      "summary": "1 月 4 日特工喜剧《退休特工管理组》、1 月 16 日金宣虎×金允石合作新剧、2 月职场奇幻剧、3 月全度妍×朴海秀主演新作，追剧日历提前码住。",
+      "tags": [
+        "即将上线",
+        "韩剧",
+        "2027片单"
+      ],
+      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
     },
     {
       "id": "rss-c144d4081a64",
@@ -214,62 +257,6 @@
       ],
       "url": "https://collider.com/harry-potter-hbo-hogwarts-legacy-2-story-connection/",
       "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/hogwarts-legacy.jpg"
-    },
-    {
-      "id": "rss-60232afa7403",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Soompi (韩剧与日韩娱乐)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Yoo Jae Myung Is A Gruff But Warmhearted Village Protector In New Film “Seeking The King”",
-      "summary": "The upcoming film “Seeking the King” has unveiled new stills of Yoo Jae Myung in character! “Seeking the King” is a sci-fi film that follows the adventures of m…",
-      "tags": [
-        "影视资讯"
-      ],
-      "url": "https://www.soompi.com/article/1901275wpp/yoo-jae-myung-is-a-gruff-but-warmhearted-village-protector-in-new-film-seeking-the-king"
-    },
-    {
-      "id": "rss-e9f1d0e8b4ac",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Soompi (韩剧与日韩娱乐)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "“Sword & Silence” Shares Behind-The-Scenes Photos Of Lee Hyun Wook, Jang Hyuk, Kim Kang Woo, And More",
-      "summary": "KBS2’s historical epic “Sword & Silence” has shared a glimpse of its stars behind the scenes of filming! Directed by Kim Yeong Jo of “Hwarang: The Poet Warrior…",
-      "tags": [
-        "影视资讯"
-      ],
-      "url": "https://www.soompi.com/article/1900989wpp/sword-silence-shares-behind-the-scenes-photos-of-lee-hyun-wook-jang-hyuk-kim-kang-woo-and-more"
-    },
-    {
-      "id": "rss-697a00b7ba26",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Soompi (韩剧与日韩娱乐)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Kim Hye Soo, Lee Je Hoon, And Ahn Jae Hong Share Closing Remarks Following “Signal: Part 2” Finale",
-      "summary": "“Signal: Part 2” has come to a successful close! Starring Kim Hye Soo, Lee Je Hoon, Ahn Jae Hong, and Cho Jin Woong, “Signal: Part 2” is the long-awaited second…",
-      "tags": [
-        "影视资讯"
-      ],
-      "url": "https://www.soompi.com/article/1901210wpp/kim-hye-soo-lee-je-hoon-and-ahn-jae-hong-share-closing-remarks-following-signal-part-2-finale"
-    },
-    {
-      "id": "rss-86d18b58643a",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Soompi (韩剧与日韩娱乐)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "3 Points To Look Forward To In “Culinary Class Wars 3”",
-      "summary": "With its premiere just around the corner, the upcoming third season of “Culinary Class Wars” has shared three key points to look forward to! “Culinary Class War…",
-      "tags": [
-        "影视资讯"
-      ],
-      "url": "https://www.soompi.com/article/1901143wpp/3-points-to-look-forward-to-in-culinary-class-wars-3"
     },
     {
       "id": "rss-3c3a2a6cb5dc",
@@ -902,22 +889,6 @@
         "设计媒体"
       ],
       "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/"
-    },
-    {
-      "id": "soompi-tvn-2027-lineup",
-      "topic": "drama",
-      "platform": "影视资讯",
-      "source": "Soompi · 韩剧快讯",
-      "date": "2026-12-24",
-      "duration": "新剧前瞻",
-      "title": "tvN 公布 2027 重磅韩剧片单：车胜元、金宣虎、全度妍、徐仁国回归",
-      "summary": "包括 1 月初开播的特工搭档新剧、金宣虎与金允石合作新剧、全度妍与朴海秀主演的 3 月新作等，开年追剧日历提前码住。",
-      "tags": [
-        "韩剧",
-        "tvN",
-        "2027片单"
-      ],
-      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
     },
     {
       "id": "rss-dec6fb6c3dbc",
