@@ -4,11 +4,11 @@
   "description": "手机随时看的每日 AI、UI/动效、空间美学、企业管理与时事简报",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0f1115",
-  "theme_color": "#0f1115",
+  "background_color": "#F6F4EC",
+  "theme_color": "#F6F4EC",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%232563eb'/%3E%3Ccircle cx='96' cy='96' r='52' fill='none' stroke='%23ffffff' stroke-width='10' opacity='0.35'/%3E%3Ccircle cx='96' cy='96' r='30' fill='none' stroke='%23ffffff' stroke-width='10' opacity='0.65'/%3E%3Ccircle cx='96' cy='96' r='12' fill='%23ffffff'/%3E%3Cpath d='M96 96 L138 58' stroke='%23ffffff' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23FAF8F1'/%3E%3Cpath d='M93 70 C93 64 88 61.5 80 63 L48 71 C35 74 30 86 34 100 C38 114 49 121 61 118 C69 116 77 107 84 96 C89.5 88 93 79 93 70 Z' fill='%23FFF3BF' stroke='%23E0AE12' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='68' cy='90' r='17' fill='%23FDE073'/%3E%3Ccircle cx='68' cy='90' r='11.5' fill='%23F8C928'/%3E%3Ccircle cx='68' cy='90' r='6' fill='%238F6400'/%3E%3Cpath d='M99 70 C99 64 104 61.5 112 63 L144 71 C157 74 162 86 158 100 C154 114 143 121 131 118 C123 116 115 107 108 96 C102.5 88 99 79 99 70 Z' fill='%23FFF3BF' stroke='%23E0AE12' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='124' cy='90' r='17' fill='%23FDE073'/%3E%3Ccircle cx='124' cy='90' r='11.5' fill='%23F8C928'/%3E%3Ccircle cx='124' cy='90' r='6' fill='%238F6400'/%3E%3C/svg%3E",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any maskable"
