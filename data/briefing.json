@@ -1,0 +1,273 @@
+{
+  "issue": 1,
+  "updated_date": "2026-12-29",
+  "updated_at": "2026-12-29 21:30 CST",
+  "ok_sources": [
+    "YouTube 精选",
+    "Smashing Magazine",
+    "Awwwards",
+    "Product Hunt",
+    "Framer Blog",
+    "Pinterest Newsroom",
+    "ArchDaily",
+    "Wallpaper*",
+    "SCMP"
+  ],
+  "failed_sources": [],
+  "digest": [
+    {
+      "title": "1. AI 工具进入「安全与实效」深水区",
+      "body": "年底讨论从“玩新模型”转向真实降本工作流（n8n/自测 Web App）与 AI 网络安全防线；国内亦开始审议首部综合性 AI 法案，合规与内控值得提前关注。"
+    },
+    {
+      "title": "2. 设计与空间美学回暖「克制、触感与微交互」",
+      "body": "Pinterest 2027 预测与 ArchDaily 年度回顾均强调“线下感、材料真实度与长期耐看”；UI 领域则走向轻量交互动效、Liquid Glass 与 AI 辅助原型工具。"
+    },
+    {
+      "title": "3. 宏观与中美博弈保持高频变动",
+      "body": "美方芯片法案动向与中方反制工具箱、地方高科技投资效率成为今天政经热议焦点，涉及供应链、成本预期及跨区域业务布局。"
+    }
+  ],
+  "items": [
+    {
+      "id": "yt-12-ai-workflows",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · 自动化评测",
+      "date": "2026-12-22",
+      "duration": "视频速览",
+      "title": "12 款 AI 工作流工具从 S 到 F 分级横评（2026 年 12 月）",
+      "summary": "对比 n8n、Make、Activepieces 等主流自动化工具在复杂多步流程、自托管成本与容错维护上的真实取舍，适合企业评估是否内部部署自动化。",
+      "tags": ["工作流", "n8n", "成本评估"],
+      "url": "https://www.youtube.com/watch?v=w5GxaufLnoU"
+    },
+    {
+      "id": "yt-copilot-selftest",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · GitHub",
+      "date": "2026-12-28",
+      "duration": "新发布",
+      "title": "用 GitHub Copilot 自动化构建会「自我测试」的网页应用",
+      "summary": "演示最新 AI Agent 编程循环如何自动写代码、跑测试、修 bug 并验证页面表现，有助于理解中小团队怎么用少量人力维护内部工具。",
+      "tags": ["AI Agent", "内部工具", "自动化测试"],
+      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E"
+    },
+    {
+      "id": "yt-n8n-founder",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Nate Herk",
+      "date": "2026-12-18",
+      "duration": "深度访谈",
+      "title": "n8n 创始人谈：为什么传统死板的工作流正在失效？",
+      "summary": "探讨工作流如何从固定连线转向“出错可自检、可自愈”的智能体架构，视角非常贴近真实企业落地自动化时的痛点。",
+      "tags": ["趋势洞察", "智能体", "工作流"],
+      "url": "https://www.youtube.com/watch?v=DjeNKby4peY"
+    },
+    {
+      "id": "yt-5-free-ai",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · 效率实测",
+      "date": "2026-12-17",
+      "duration": "实操清单",
+      "title": "5 个免费自动化日常繁琐工作的 AI 流程（避坑版）",
+      "summary": "逐一实测无隐藏收费门槛的日常办公 AI 工作流，并指出其中 1 个看似省事其实容易踩坑的常见做法。",
+      "tags": ["免费工具", "办公效率", "避坑"],
+      "url": "https://www.youtube.com/watch?v=RJciX-LrcD8"
+    },
+    {
+      "id": "anthropic-ai-research",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Anthropic Research",
+      "date": "2026-12-21",
+      "duration": "6 min 读",
+      "title": "Anthropic 报告：AI 正在如何改变 AI 研发本身",
+      "summary": "第一手披露 AI 辅助训练、工具开发与基础设施调优的真实影响，能帮助管理者看清下一代模型迭代速度为何继续加快。",
+      "tags": ["前沿研究", "行业趋势"],
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "id": "aa-china-ai-cyber",
+      "topic": "ai",
+      "platform": "国际新闻",
+      "source": "Anadolu Agency",
+      "date": "2026-12-29",
+      "duration": "今日快讯",
+      "title": "中方提醒企业防范利用 AI 工具扫描 OA/ERP 的数据窃密风险",
+      "summary": "攻击者已开始使用 AI 自动化扫描企业办公系统（OA、ERP）的漏洞与接口。对使用内部系统与合同台账的企业来说，是一次务实的权限与安全提醒。",
+      "tags": ["网络安全", "企业合规", "ERP"],
+      "url": "https://aa.com.tr/en/asia-pacific/china-urges-firms-to-strengthen-cyber-defenses-against-ai-assisted-theft/4174720"
+    },
+    {
+      "id": "smashing-ui-liquid-glass",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-11",
+      "duration": "UI 专栏",
+      "title": "超越扁平化：从玻璃拟态、Liquid Glass 到高交互体验",
+      "summary": "梳理从拟物、扁平、新拟态到 Liquid Glass 的演进逻辑，并分析不同质感风格在可用性、信息层级和无障碍体验上的组合方案。",
+      "tags": ["UI 趋势", "Liquid Glass", "可用性"],
+      "url": "https://www.smashingmagazine.com/category/ui/"
+    },
+    {
+      "id": "awwwards-microinteractions",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Awwwards",
+      "date": "2026-12-20",
+      "duration": "灵感图库",
+      "title": "2026 年末精选：微交互（Microinteractions）标杆网页合集",
+      "summary": "汇聚近期获奖网站中的细腻悬停反馈、滚动联动与转场小细节，休息时翻几分钟就很容易找到可复用到自家网页的小巧思。",
+      "tags": ["微交互", "动效灵感", "网页设计"],
+      "url": "https://www.awwwards.com/websites/microinteractions/"
+    },
+    {
+      "id": "ph-3d-animation-2026",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-19",
+      "duration": "工具榜单",
+      "title": "3D 与动效小工具口碑榜：Jitter、Spline、LottieFiles 等",
+      "summary": "整理了社区高评分的网页动效与轻量 3D 工具，包括 Jitter（快速做产品动效视频）、Lottielab（交互状态机动画）与 Recraft 平面生成。",
+      "tags": ["动效工具", "小工具", "3D"],
+      "url": "https://www.producthunt.com/categories/3d-animation"
+    },
+    {
+      "id": "framer-mcp-inspiration",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Framer Blog",
+      "date": "2026-12-15",
+      "duration": "灵感专题",
+      "title": "Framer 创意合集：AI 设计代理、MCP 与悬停动效案例",
+      "summary": "包含团队如何把 MCP、Slack 代理接入网站管理流程，以及 12 种提升转化与质感的 hover 动效与排版组件示例。",
+      "tags": ["Framer", "MCP", "网页排版"],
+      "url": "https://www.framer.com/blog/inspiration"
+    },
+    {
+      "id": "pinterest-predicts-2027",
+      "topic": "design",
+      "platform": "Pinterest",
+      "source": "Pinterest Newsroom",
+      "date": "2026-12-17",
+      "duration": "年度报告",
+      "title": "Pinterest Predicts™ 2027：下一年的审美与生活方式趋势",
+      "summary": "基于平台搜索数据预测的年度趋势报告，强调“模拟/线下社交空间”“去数字疲惫的手作感”与更有辨识度的视觉色彩语言。",
+      "tags": ["Pinterest", "年度趋势", "视觉审美"],
+      "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/"
+    },
+    {
+      "id": "archdaily-interior-2026",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily",
+      "date": "2026-12-19",
+      "duration": "空间回顾",
+      "title": "不止于“完工那一刻”：2026 室内设计的 5 条核心脉络",
+      "summary": "讨论空间美学如何从拍照好看转向“经得起时间使用与变化”：克制色调、自然材质、柔和光线以及灵活可变的功能分区。",
+      "tags": ["空间美学", "室内设计", "材质"],
+      "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026"
+    },
+    {
+      "id": "wallpaper-oppo-photo",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Wallpaper*",
+      "date": "2026-12-28",
+      "duration": "视觉欣赏",
+      "title": "OPPO 摄影奖 2026：移动影像构图与视觉叙事的变化",
+      "summary": "从获奖作品观察当下日常光影、街头几何构图与人物情绪表达的新取向，适合用来校准审美与平面构图直觉。",
+      "tags": ["摄影构图", "平面灵感", "视觉"],
+      "url": "https://www.wallpaper.com/art/photography/oppo-photography-awards-2026"
+    },
+    {
+      "id": "hellogrowth-ai-biz",
+      "topic": "business",
+      "platform": "科技资讯",
+      "source": "HelloGrowth",
+      "date": "2026-12-18",
+      "duration": "商业简报",
+      "title": "2026 年 12 月 AI 商业动态时间线：对企业意味着什么？",
+      "summary": "浓缩本月主流办公与 AI 产品变化（跨应用协作、对话与工作流合并等），从老板和团队负责人角度拆解哪些变化值得跟进、哪些只需观望。",
+      "tags": ["商业趋势", "AI 落地", "组织效率"],
+      "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
+    },
+    {
+      "id": "yt-fintech-founders",
+      "topic": "business",
+      "platform": "YouTube",
+      "source": "YouTube · 创业思考",
+      "date": "2026-12-22",
+      "duration": "书籍精讲",
+      "title": "为什么新入局者总能在成熟行业里撕开口子？（创业者复盘）",
+      "summary": "大公司擅长在既有模式里渐进优化，而没有历史包袱的新团队可以从零重构流程。很适合传统行业管理者用来反向体检自家流程。",
+      "tags": ["创业思维", "流程重构", "竞争壁垒"],
+      "url": "https://www.youtube.com/watch?v=RUgfIcx98Ic"
+    },
+    {
+      "id": "yt-trust-revenue",
+      "topic": "business",
+      "platform": "YouTube",
+      "source": "YouTube · UNBOUND 2026",
+      "date": "2026-10-15",
+      "duration": "管理演讲",
+      "title": "如何建立真正能带来营收的客户信任？",
+      "summary": "核心观点直白：明确说出“我是谁、我不服务谁”，把口碑案例透明化，让企业在信息过载的时代成为客户首选的可靠来源。",
+      "tags": ["B2B 增长", "品牌信任", "管理演讲"],
+      "url": "https://www.youtube.com/watch?v=SFfan-wNDh8"
+    },
+    {
+      "id": "scmp-china-ai-law",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 中国政治",
+      "date": "2026-12-28",
+      "duration": "重点政策",
+      "title": "中国最高立法机构开始审议首部综合性人工智能法草案",
+      "summary": "标志着国内 AI 治理从分散的部门规章迈向更高层级的综合立法阶段，未来将直接影响企业合规边界、数据安全与 AI 应用准入。",
+      "tags": ["中国政治", "AI 立法", "监管政策"],
+      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+    },
+    {
+      "id": "scmp-rare-earths",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 外交观察",
+      "date": "2026-12-29",
+      "duration": "今日头条",
+      "title": "分析：“比稀土更强”——中方应对对华博弈的多元反制工具",
+      "summary": "结合最新政府数据与外交表态，分析除了稀土出口管制之外，中国在供应链与经贸反制层面仍握有哪些筹码及可能的外溢影响。",
+      "tags": ["中美关系", "供应链", "宏观研判"],
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+    },
+    {
+      "id": "scmp-local-hitech",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 中国经济",
+      "date": "2026-12-29",
+      "duration": "深度分析",
+      "title": "地方政府重复投资，是否正在稀释高科技产业雄心？",
+      "summary": "聚焦低空经济与新兴制造赛道中各地一窝蜂补贴与产能内卷问题，折射出 2027 年财政约束下地方招商与产业政策的转向压力。",
+      "tags": ["中国经济", "地方财政", "产业政策"],
+      "url": "https://www.scmp.com/economy/china-economy/article/3379678/are-chinas-hi-tech-industrial-ambitions-risk-wasteful-local-investment"
+    },
+    {
+      "id": "scmp-trump-chip-bill",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 美国政治",
+      "date": "2026-12-28",
+      "duration": "时事快讯",
+      "title": "特朗普意外表态：不会签署对华芯片法案，但将任其生效",
+      "summary": "释放出美国国内对科技限制法案的微妙博弈信号，涉及未来一年半导体供应链预期与中美科技议题的谈判节奏。",
+      "tags": ["美国政治", "芯片法案", "国际时事"],
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
+    }
+  ]
+}

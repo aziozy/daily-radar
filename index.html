@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="灵感雷达" />
+  <meta name="theme-color" content="#0f1115" id="metaThemeColor" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>每日灵感雷达 · Daily Radar</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-2: #eef0f4;
+      --text: #111827;
+      --muted: #5b6472;
+      --border: #e3e6ec;
+      --primary: #2563eb;
+      --primary-text: #ffffff;
+      --success: #059669;
+      --warn: #d97706;
+      --danger: #dc2626;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --nav-bg: rgba(255, 255, 255, 0.88);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0f1115;
+        --surface: #161922;
+        --surface-2: #1f2430;
+        --text: #f3f4f6;
+        --muted: #9aa3b2;
+        --border: #262c3a;
+        --primary: #3b82f6;
+        --primary-text: #ffffff;
+        --success: #34d399;
+        --warn: #fbbf24;
+        --danger: #f87171;
+        --shadow: none;
+        --nav-bg: rgba(22, 25, 34, 0.88);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0f1115;
+      --surface: #161922;
+      --surface-2: #1f2430;
+      --text: #f3f4f6;
+      --muted: #9aa3b2;
+      --border: #262c3a;
+      --primary: #3b82f6;
+      --primary-text: #ffffff;
+      --success: #34d399;
+      --warn: #fbbf24;
+      --danger: #f87171;
+      --shadow: none;
+      --nav-bg: rgba(22, 25, 34, 0.88);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; background: none; border: none; }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand { display: flex; flex-direction: column; min-width: 0; }
+    .brand-row { display: flex; align-items: center; gap: 8px; }
+    .brand h1 { font-size: 18px; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
+    .pill-live {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 600;
+      padding: 2px 8px; border-radius: 999px;
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .dot { width: 6px; height: 6px; border-radius: 999px; background: var(--success); }
+    .meta-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .header-actions { display: flex; align-items: center; gap: 6px; shrink: 0; }
+    .icon-btn {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--surface); border: 1px solid var(--border);
+      font-size: 15px;
+    }
+    .icon-btn:active { transform: scale(0.95); }
+
+    /* Container */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 16px 24px;
+    }
+
+    /* Search bar */
+    .search-wrap { margin-bottom: 12px; display: none; }
+    .search-wrap.open { display: block; }
+    .search-input {
+      width: 100%; padding: 10px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--text); font-size: 14px; outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); }
+
+    /* Digest */
+    .digest {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .digest-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 13px; font-weight: 700; margin-bottom: 10px;
+    }
+    .digest-toggle { font-size: 12px; color: var(--muted); font-weight: 500; }
+    .digest-grid {
+      display: grid; grid-template-columns: 1fr; gap: 8px;
+    }
+    .digest-item {
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .digest-item strong { display: block; margin-bottom: 3px; font-size: 13px; }
+    .digest-item span { color: var(--muted); }
+
+    /* Horizontal topic tabs */
+    .tabs {
+      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px;
+      scrollbar-width: none; -ms-overflow-style: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      padding: 7px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 500;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .tab.active {
+      background: var(--primary); border-color: var(--primary); color: var(--primary-text);
+    }
+
+    .toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px; font-size: 12px; color: var(--muted);
+    }
+    .progress-inline { display: flex; align-items: center; gap: 8px; }
+    .mini-bar {
+      width: 72px; height: 5px; border-radius: 999px;
+      background: var(--surface-2); overflow: hidden;
+    }
+    .mini-bar > div { height: 100%; background: var(--primary); transition: width .25s ease; }
+
+    /* Cards */
+    .grid {
+      display: grid; grid-template-columns: 1fr; gap: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
+      box-shadow: var(--shadow);
+      transition: border-color .15s ease;
+    }
+    .card.read { opacity: 0.65; }
+    .card-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-size: 12px;
+    }
+    .badge-group { display: flex; align-items: center; gap: 6px; min-width: 0; }
+    .badge {
+      padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 11px;
+      background: var(--surface-2); border: 1px solid var(--border);
+    }
+    .badge.yt { color: var(--danger); }
+    .badge.pin { color: var(--warn); }
+    .badge.news { color: var(--primary); }
+    .topic-label { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .date-label { color: var(--muted); font-variant-numeric: tabular-nums; flex-shrink: 0; }
+
+    .card-title { font-size: 15.5px; font-weight: 700; line-height: 1.4; margin: 0; }
+    .card-summary { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.55; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11.5px; color: var(--muted);
+      background: var(--surface-2); padding: 2px 8px; border-radius: 6px;
+    }
+    .card-foot {
+      padding-top: 10px; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .source-name { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .btn {
+      padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 500;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+    }
+    .btn.saved { border-color: var(--warn); color: var(--warn); }
+    .btn.done { border-color: var(--success); color: var(--success); }
+    .btn.primary {
+      background: var(--primary); border-color: var(--primary); color: var(--primary-text);
+      font-weight: 600;
+    }
+
+    /* Quick Links & Feed views */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .panel h2 { font-size: 15px; margin: 0 0 6px; }
+    .panel p { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+    .link-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .quick-link {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 14px; border-radius: 12px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      font-size: 14px; font-weight: 600;
+    }
+    .quick-link span.sub { font-size: 12px; color: var(--muted); font-weight: 400; }
+
+    .feed-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px;
+    }
+    .feed-row:last-child { border-bottom: none; }
+    .feed-meta { font-size: 11.5px; color: var(--muted); }
+
+    .empty {
+      text-align: center; padding: 48px 16px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      color: var(--muted); font-size: 14px;
+    }
+
+    /* Bottom Navigation (Mobile App Feel) */
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 30;
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 6px 12px calc(6px + env(safe-area-inset-bottom));
+    }
+    .bottom-nav-inner {
+      max-width: 520px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
+    }
+    .nav-item {
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      padding: 6px 4px; border-radius: 12px;
+      font-size: 11px; color: var(--muted); font-weight: 500;
+    }
+    .nav-item .ico { font-size: 17px; line-height: 1.1; }
+    .nav-item.active { color: var(--primary); background: var(--surface-2); font-weight: 700; }
+
+    .hidden { display: none !important; }
+
+    /* Toast */
+    .toast {
+      position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      background: var(--text); color: var(--bg);
+      padding: 8px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      opacity: 0; pointer-events: none; transition: opacity .2s ease; z-index: 50;
+    }
+    .toast.show { opacity: 1; }
+
+    /* Desktop enhancements */
+    @media (min-width: 720px) {
+      .digest-grid { grid-template-columns: repeat(3, 1fr); }
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .link-grid { grid-template-columns: repeat(2, 1fr); }
+      .search-wrap { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-row">
+          <h1>每日灵感雷达</h1>
+          <span class="pill-live"><span class="dot"></span><span id="issueBadge">第 01 期</span></span>
+        </div>
+        <div class="meta-sub" id="updatedAt">加载中...</div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" type="button" aria-label="搜索">⌕</button>
+        <button class="icon-btn" id="hideReadBtn" type="button" title="隐藏已读" aria-label="隐藏已读">○</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换深浅主题">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Today / Saved View -->
+    <section id="viewFeed">
+      <div class="search-wrap" id="searchWrap">
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索标题、关键词、来源..." />
+      </div>
+
+      <div class="digest" id="digestBox">
+        <div class="digest-head">
+          <span>今日三分钟速览（管理视角）</span>
+          <button class="digest-toggle" id="digestToggle" type="button">收起</button>
+        </div>
+        <div class="digest-grid" id="digestGrid"></div>
+      </div>
+
+      <div class="tabs" id="topicTabs"></div>
+
+      <div class="toolbar">
+        <span id="resultCount">共 0 条</span>
+        <div class="progress-inline">
+          <span id="readPct">已读 0%</span>
+          <div class="mini-bar"><div id="miniBarFill" style="width:0%"></div></div>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid"></div>
+      <div class="empty hidden" id="emptyState">
+        <div>当前筛选下没有内容</div>
+        <button class="btn primary" id="resetBtn" type="button" style="margin-top:12px">显示全部</button>
+      </div>
+    </section>
+
+    <!-- Quick Direct Links (X & Pinterest) -->
+    <section id="viewLinks" class="hidden">
+      <div class="panel">
+        <h2>𝕏 实时热议直达</h2>
+        <p>X 平台限制未登录自动抓取，点击下面按钮可直接在手机 X App / 浏览器打开最新高热讨论。</p>
+        <div class="link-grid">
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(AI%20agent%20OR%20automation%20workflow)&src=typed_query&f=top">
+            <div>AI 工具与自动化<br><span class="sub">Agent / 工作流 / 新工具</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(UI%20design%20OR%20motion%20design%20OR%20web%20design)&src=typed_query&f=top">
+            <div>UI / 网页 / 动效<br><span class="sub">微交互 / 动效 / 小工具</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(interior%20design%20OR%20architecture%20minimal%20OR%20graphic%20design)&src=typed_query&f=top">
+            <div>空间美学与平面创意<br><span class="sub">建筑 / 室内 / 视觉海报</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(management%20OR%20startup%20OR%20business%20strategy)&src=typed_query&f=top">
+            <div>企业管理与商业趋势<br><span class="sub">组织效率 / 战略 / 创业</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://x.com/search?q=(China%20policy%20OR%20%E4%B8%AD%E5%9B%BD%20%E6%97%B6%E6%94%BF)&src=typed_query&f=top">
+            <div>时事与中国政治动态<br><span class="sub">政策 / 宏观 / 中美动态</span></div><span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>📌 Pinterest 灵感直达</h2>
+        <p>一键打开高审美瀑布流，适合休息时快速收集视觉参考。</p>
+        <div class="link-grid">
+          <a class="quick-link" target="_blank" rel="noopener" href="https://www.pinterest.com/search/pins/?q=minimalist%20interior%20architecture">
+            <div>极简空间与建筑美学<br><span class="sub">光影 / 材质 / 办公与家居</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://www.pinterest.com/search/pins/?q=ui%20web%20design%20editorial%20layout">
+            <div>网页排版与 UI 交互<br><span class="sub">杂志感 / 卡片 / 动效灵感</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://www.pinterest.com/search/pins/?q=graphic%20design%20poster%20typography">
+            <div>平面设计与字体海报<br><span class="sub">版式 / 配色 / 品牌视觉</span></div><span>↗</span>
+          </a>
+          <a class="quick-link" target="_blank" rel="noopener" href="https://newsroom.pinterest.com/news/">
+            <div>Pinterest 官方趋势站<br><span class="sub">年度 Predicts 报告</span></div><span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscriptions / Status View -->
+    <section id="viewSources" class="hidden">
+      <div class="panel">
+        <h2>自动抓取状态</h2>
+        <p>由 GitHub Actions 每天北京时间 09:00 自动运行，抓取最新 RSS 并刷新本页。想加任何 YouTube 频道或 Pinterest 公开画板，只需编辑仓库里的 <code>feeds.json</code>。</p>
+        <div id="feedList"></div>
+      </div>
+      <div class="panel">
+        <h2>添加到手机主屏幕</h2>
+        <p><strong>iPhone (Safari)：</strong>点底部「分享」→「添加到主屏幕」，即可像 App 一样打开。<br><strong>Android (Chrome)：</strong>点右上角菜单 →「安装应用 / 添加到主屏幕」。</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button class="nav-item active" data-nav="today" type="button">
+        <span class="ico">◈</span><span>今日</span>
+      </button>
+      <button class="nav-item" data-nav="saved" type="button">
+        <span class="ico">★</span><span>收藏</span>
+      </button>
+      <button class="nav-item" data-nav="links" type="button">
+        <span class="ico">↗</span><span>直达</span>
+      </button>
+      <button class="nav-item" data-nav="sources" type="button">
+        <span class="ico">⚙</span><span>订阅</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const TOPICS = [
+      { id: 'all', label: '全部' },
+      { id: 'ai', label: 'AI 自动化' },
+      { id: 'ui', label: 'UI / 动效' },
+      { id: 'design', label: '空间与视觉' },
+      { id: 'business', label: '企业与管理' },
+      { id: 'politics', label: '时事与中国' }
+    ];
+
+    const STORE_KEY = 'daily_radar_mobile_v1';
+    const THEME_KEY = 'daily_radar_theme';
+
+    const state = {
+      nav: 'today',
+      topic: 'all',
+      search: '',
+      hideRead: false,
+      readIds: [],
+      savedIds: [],
+      data: { issue: 1, updated_at: '', digest: [], items: [] },
+      feeds: []
+    };
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+      if (Array.isArray(saved.readIds)) state.readIds = saved.readIds;
+      if (Array.isArray(saved.savedIds)) state.savedIds = saved.savedIds;
+    } catch (_) {}
+
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.getElementById('metaThemeColor').content = savedTheme === 'dark' ? '#0f1115' : '#f6f7f9';
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({
+          readIds: state.readIds,
+          savedIds: state.savedIds
+        }));
+      } catch (_) {}
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__tt);
+      window.__tt = setTimeout(() => el.classList.remove('show'), 1800);
+    }
+
+    function escapeHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function badgeClass(platform) {
+      if (platform === 'YouTube') return 'yt';
+      if (platform === 'Pinterest') return 'pin';
+      if (platform === '国际新闻') return 'news';
+      return '';
+    }
+
+    function topicLabel(id) {
+      const found = TOPICS.find(t => t.id === id);
+      return found ? found.label : '';
+    }
+
+    function renderDigest() {
+      const box = document.getElementById('digestBox');
+      const grid = document.getElementById('digestGrid');
+      const digest = state.data.digest || [];
+      if (!digest.length || state.nav === 'saved') {
+        box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      grid.innerHTML = digest.map(d => `
+        <div class="digest-item">
+          <strong>${escapeHtml(d.title)}</strong>
+          <span>${escapeHtml(d.body)}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderTabs() {
+      const items = state.nav === 'saved'
+        ? state.data.items.filter(i => state.savedIds.includes(i.id))
+        : state.data.items;
+
+      document.getElementById('topicTabs').innerHTML = TOPICS.map(t => {
+        const count = t.id === 'all' ? items.length : items.filter(i => i.topic === t.id).length;
+        const cls = state.topic === t.id ? 'tab active' : 'tab';
+        return `<button class="${cls}" type="button" data-topic="${t.id}">${t.label} ${count}</button>`;
+      }).join('');
+
+      document.querySelectorAll('#topicTabs .tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.topic = btn.dataset.topic;
+          renderFeed();
+        });
+      });
+    }
+
+    function renderFeed() {
+      renderDigest();
+      renderTabs();
+
+      const q = state.search.trim().toLowerCase();
+      const base = state.nav === 'saved'
+        ? state.data.items.filter(i => state.savedIds.includes(i.id))
+        : state.data.items;
+
+      const list = base.filter(item => {
+        if (state.topic !== 'all' && item.topic !== state.topic) return false;
+        if (state.hideRead && state.nav !== 'saved' && state.readIds.includes(item.id)) return false;
+        if (q) {
+          const hay = (item.title + ' ' + item.summary + ' ' + item.source + ' ' + (item.tags || []).join(' ')).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const total = state.data.items.length || 1;
+      const readCount = state.readIds.filter(id => state.data.items.some(i => i.id === id)).length;
+      const pct = Math.round((readCount / total) * 100);
+      document.getElementById('readPct').textContent = `已读 ${pct}%`;
+      document.getElementById('miniBarFill').style.width = `${pct}%`;
+      document.getElementById('resultCount').textContent = state.nav === 'saved'
+        ? `收藏 ${list.length} 条`
+        : `显示 ${list.length} / ${state.data.items.length} 条`;
+
+      const grid = document.getElementById('cardGrid');
+      const empty = document.getElementById('emptyState');
+
+      if (!list.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = list.map(item => {
+        const isRead = state.readIds.includes(item.id);
+        const isSaved = state.savedIds.includes(item.id);
+        return `
+          <article class="card ${isRead && state.nav !== 'saved' ? 'read' : ''}">
+            <div class="card-top">
+              <div class="badge-group">
+                <span class="badge ${badgeClass(item.platform)}">${escapeHtml(item.platform)}</span>
+                <span class="topic-label">${topicLabel(item.topic)}</span>
+              </div>
+              <span class="date-label">${escapeHtml(item.date || '')}</span>
+            </div>
+            <h3 class="card-title">
+              <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" data-open="${escapeHtml(item.id)}">
+                ${escapeHtml(item.title)}
+              </a>
+            </h3>
+            <p class="card-summary">${escapeHtml(item.summary)}</p>
+            <div class="tags">
+              ${(item.tags || []).slice(0, 3).map(tag => `<span class="tag">#${escapeHtml(tag)}</span>`).join('')}
+            </div>
+            <div class="card-foot">
+              <span class="source-name">${escapeHtml(item.source)}</span>
+              <div class="actions">
+                <button class="btn ${isRead ? 'done' : ''}" type="button" data-read="${escapeHtml(item.id)}">${isRead ? '✓ 已读' : '已读'}</button>
+                <button class="btn ${isSaved ? 'saved' : ''}" type="button" data-save="${escapeHtml(item.id)}">${isSaved ? '★ 已藏' : '☆ 收藏'}</button>
+                <a class="btn primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener" data-open="${escapeHtml(item.id)}">看原文</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-read]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.read;
+          state.readIds = state.readIds.includes(id)
+            ? state.readIds.filter(x => x !== id)
+            : [...state.readIds, id];
+          saveState();
+          renderFeed();
+        });
+      });
+
+      grid.querySelectorAll('[data-save]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.save;
+          if (state.savedIds.includes(id)) {
+            state.savedIds = state.savedIds.filter(x => x !== id);
+            toast('已取消收藏');
+          } else {
+            state.savedIds = [...state.savedIds, id];
+            toast('已收藏到手机本地');
+          }
+          saveState();
+          renderFeed();
+        });
+      });
+
+      grid.querySelectorAll('[data-open]').forEach(el => {
+        el.addEventListener('click', () => {
+          const id = el.dataset.open;
+          if (!state.readIds.includes(id)) {
+            state.readIds = [...state.readIds, id];
+            saveState();
+            setTimeout(renderFeed, 60);
+          }
+        });
+      });
+    }
+
+    function renderSources() {
+      const wrap = document.getElementById('feedList');
+      const ok = new Set(state.data.ok_sources || []);
+      const fail = new Set(state.data.failed_sources || []);
+      if (!state.feeds.length) {
+        wrap.innerHTML = '<div class="feed-meta">正在读取 feeds.json...</div>';
+        return;
+      }
+      wrap.innerHTML = state.feeds.map(f => {
+        let status = '待更新';
+        if (ok.has(f.name)) status = '✓ 正常';
+        else if (fail.has(f.name)) status = '× 跳过';
+        return `
+          <div class="feed-row">
+            <div>
+              <div><strong>${escapeHtml(f.name)}</strong></div>
+              <div class="feed-meta">${escapeHtml(f.platform)} · ${topicLabel(f.topic)}</div>
+            </div>
+            <span class="badge">${status}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function switchNav(nav) {
+      state.nav = nav;
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
+      document.getElementById('viewFeed').classList.toggle('hidden', nav === 'links' || nav === 'sources');
+      document.getElementById('viewLinks').classList.toggle('hidden', nav !== 'links');
+      document.getElementById('viewSources').classList.toggle('hidden', nav !== 'sources');
+      if (nav === 'today' || nav === 'saved') renderFeed();
+      if (nav === 'sources') renderSources();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Wire events
+    document.querySelectorAll('.nav-item').forEach(btn => {
+      btn.addEventListener('click', () => switchNav(btn.dataset.nav));
+    });
+    document.getElementById('searchToggleBtn').addEventListener('click', () => {
+      const w = document.getElementById('searchWrap');
+      w.classList.toggle('open');
+      if (w.classList.contains('open')) document.getElementById('searchInput').focus();
+    });
+    document.getElementById('searchInput').addEventListener('input', e => {
+      state.search = e.target.value;
+      renderFeed();
+    });
+    document.getElementById('hideReadBtn').addEventListener('click', function () {
+      state.hideRead = !state.hideRead;
+      this.textContent = state.hideRead ? '●' : '○';
+      toast(state.hideRead ? '已隐藏已读内容' : '显示全部内容');
+      renderFeed();
+    });
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme');
+      const next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem(THEME_KEY, next);
+      document.getElementById('metaThemeColor').content = next === 'dark' ? '#0f1115' : '#f6f7f9';
+    });
+    document.getElementById('digestToggle').addEventListener('click', function () {
+      const g = document.getElementById('digestGrid');
+      const h = g.classList.toggle('hidden');
+      this.textContent = h ? '展开' : '收起';
+    });
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      state.topic = 'all';
+      state.search = '';
+      state.hideRead = false;
+      document.getElementById('searchInput').value = '';
+      document.getElementById('hideReadBtn').textContent = '○';
+      renderFeed();
+    });
+
+    async function init() {
+      try {
+        const res = await fetch('./data/briefing.json?t=' + Date.now());
+        if (res.ok) {
+          state.data = await res.json();
+          const issueNum = String(state.data.issue || 1).padStart(2, '0');
+          document.getElementById('issueBadge').textContent = `第 ${issueNum} 期`;
+          document.getElementById('updatedAt').textContent = `更新于 ${state.data.updated_at || state.data.updated_date || '今日'}`;
+        }
+      } catch (e) {
+        document.getElementById('updatedAt').textContent = '数据读取失败，请稍后刷新';
+      }
+      renderFeed();
+
+      try {
+        const fRes = await fetch('./feeds.json?t=' + Date.now());
+        if (fRes.ok) {
+          const cfg = await fRes.json();
+          state.feeds = cfg.feeds || [];
+        }
+      } catch (_) {}
+    }
+
+    init();
+  </script>
+</body>
+</html>
