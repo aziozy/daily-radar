@@ -1,19 +1,24 @@
 {
   "issue": 1,
   "updated_date": "2026-12-29",
-  "updated_at": "2026-12-29 21:30 CST",
+  "updated_at": "2026-12-29 21:33 CST",
   "ok_sources": [
-    "YouTube 精选",
+    "TechCrunch AI",
     "Smashing Magazine",
-    "Awwwards",
+    "Codrops (交互与动效)",
     "Product Hunt",
-    "Framer Blog",
-    "Pinterest Newsroom",
-    "ArchDaily",
-    "Wallpaper*",
-    "SCMP"
+    "ArchDaily (空间与建筑)",
+    "Dezeen (设计灵感)",
+    "SCMP 中国动态",
+    "BBC 中文",
+    "YouTube · Fireship",
+    "YouTube · DesignCourse"
   ],
-  "failed_sources": [],
+  "failed_sources": [
+    "Hacker News 精选",
+    "Harvard Business Review",
+    "36氪"
+  ],
   "digest": [
     {
       "title": "1. AI 工具进入「安全与实效」深水区",
@@ -30,64 +35,270 @@
   ],
   "items": [
     {
-      "id": "yt-12-ai-workflows",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · 自动化评测",
-      "date": "2026-12-22",
-      "duration": "视频速览",
-      "title": "12 款 AI 工作流工具从 S 到 F 分级横评（2026 年 12 月）",
-      "summary": "对比 n8n、Make、Activepieces 等主流自动化工具在复杂多步流程、自托管成本与容错维护上的真实取舍，适合企业评估是否内部部署自动化。",
-      "tags": ["工作流", "n8n", "成本评估"],
-      "url": "https://www.youtube.com/watch?v=w5GxaufLnoU"
-    },
-    {
-      "id": "yt-copilot-selftest",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · GitHub",
-      "date": "2026-12-28",
-      "duration": "新发布",
-      "title": "用 GitHub Copilot 自动化构建会「自我测试」的网页应用",
-      "summary": "演示最新 AI Agent 编程循环如何自动写代码、跑测试、修 bug 并验证页面表现，有助于理解中小团队怎么用少量人力维护内部工具。",
-      "tags": ["AI Agent", "内部工具", "自动化测试"],
-      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E"
-    },
-    {
-      "id": "yt-n8n-founder",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · Nate Herk",
-      "date": "2026-12-18",
-      "duration": "深度访谈",
-      "title": "n8n 创始人谈：为什么传统死板的工作流正在失效？",
-      "summary": "探讨工作流如何从固定连线转向“出错可自检、可自愈”的智能体架构，视角非常贴近真实企业落地自动化时的痛点。",
-      "tags": ["趋势洞察", "智能体", "工作流"],
-      "url": "https://www.youtube.com/watch?v=DjeNKby4peY"
-    },
-    {
-      "id": "yt-5-free-ai",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · 效率实测",
-      "date": "2026-12-17",
-      "duration": "实操清单",
-      "title": "5 个免费自动化日常繁琐工作的 AI 流程（避坑版）",
-      "summary": "逐一实测无隐藏收费门槛的日常办公 AI 工作流，并指出其中 1 个看似省事其实容易踩坑的常见做法。",
-      "tags": ["免费工具", "办公效率", "避坑"],
-      "url": "https://www.youtube.com/watch?v=RJciX-LrcD8"
-    },
-    {
-      "id": "anthropic-ai-research",
+      "id": "rss-a5afb46d3620",
       "topic": "ai",
       "platform": "科技资讯",
-      "source": "Anthropic Research",
-      "date": "2026-12-21",
-      "duration": "6 min 读",
-      "title": "Anthropic 报告：AI 正在如何改变 AI 研发本身",
-      "summary": "第一手披露 AI 辅助训练、工具开发与基础设施调优的真实影响，能帮助管理者看清下一代模型迭代速度为何继续加快。",
-      "tags": ["前沿研究", "行业趋势"],
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "id": "rss-89a3a6fec923",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "id": "rss-c7432ebaf234",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "id": "rss-eb0a76b346a0",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in makin…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+    },
+    {
+      "id": "rss-422a5deeba67",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
+      "summary": "Danish architecture practice Schmidt Hammer Lassen , together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner S…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen"
+    },
+    {
+      "id": "rss-3c09ce7cf6fc",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Inspire / Agence d’Architecture Bechu & Associés",
+      "summary": "At the entrance to La Défense, INSPIRE replaces a concrete-and-steel tower with a timber-frame office building, opening a new low-carbon path for the business d…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes"
+    },
+    {
+      "id": "rss-245877a27f2f",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "2027 Color Trends for Architecture Point to Earthy Greens and Muted Pinks",
+      "summary": "Alongside the Pantone Color Institute's annual announcement , major paint companies have shared their views on the color trends for 2027. These predictions serv…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191046/2027-color-trends-for-architecture-point-to-earthy-greens-and-muted-pinks"
+    },
+    {
+      "id": "rss-3467cc488bdd",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "The Best Architectural Drawings of 2026",
+      "summary": "As another year draws to a close, ArchDaily's team of curators is pleased to present a curated collection of the best architectural drawings published throughou…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1190741/the-best-architectural-drawings-of-2026"
+    },
+    {
+      "id": "rss-2a11109e44b5",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Dusapin & Associés Architectes unites stone farmhouse with oak extension in French countryside",
+      "summary": "French studio Dusapin & Associés Architectes has inserted an oak volume between two perpendicular farmhouse buildings to form this home in the countryside south…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/"
+    },
+    {
+      "id": "rss-cc04c2b69a56",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
+      "summary": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomateria…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/"
+    },
+    {
+      "id": "rss-dba90642c01a",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+      "summary": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\".…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/"
+    },
+    {
+      "id": "rss-fadaa466c3e6",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
+      "summary": "China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academ…",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+    },
+    {
+      "id": "rss-06feb3f6beba",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
+      "summary": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost pro…",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china"
+    },
+    {
+      "id": "rss-72d7f6f7cf08",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "China’s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
+      "summary": "One of China’s brightest physicists, whose work and influence helped turn Wuhan’s Optics Valley into a pillar of Beijing’s push for chip self-reliance, is under…",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite"
+    },
+    {
+      "id": "rss-64b718591e8f",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "SCMP Plus’ year in review 2026: artificial intelligence",
+      "summary": "Artificial intelligence (AI) moved out of the research lab and into the real world in 2026 as start-ups went from chasing benchmark scores to facing financial r…",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378492/scmp-plus-year-review-2026-artificial-intelligence"
+    },
+    {
+      "id": "rss-3b13e79d8e29",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？",
+      "summary": "一些專家質疑，古巴軍方是否具備對美國本土構成威脅的技術能力。",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "rss-1d4604d2754b",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "特朗普選擇有限度空襲古巴，但下一步行動仍不明朗",
+      "summary": "美國總統發動此次攻擊的理由，將在未來幾週內受到檢驗。",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "rss-73ff08e70628",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+      "summary": "特朗普（Donald Trump；川普）表態拒絕簽署國會通過的晶片出口管制法案，卻又不願否決。他強調美中關係與農民利益優先，並把台灣晶片說成「中國（台灣！）製造」。他是否真正在意的是短期貿易成果與稀土槓桿？而台灣是否被當成美中談判的籌碼？",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "rss-1e4cf4606b4d",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "音樂劇《漢密爾頓》中國巡演未獲批，談推翻專制成禁忌？",
+      "summary": "百老匯音樂劇《漢密爾頓》原計劃2027年赴中國北京、上海等地巡演，但劇組日前宣佈演出未獲批，香港檔期亦被取消。當局未有告知原因。",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": "aa-china-ai-cyber",
@@ -98,20 +309,321 @@
       "duration": "今日快讯",
       "title": "中方提醒企业防范利用 AI 工具扫描 OA/ERP 的数据窃密风险",
       "summary": "攻击者已开始使用 AI 自动化扫描企业办公系统（OA、ERP）的漏洞与接口。对使用内部系统与合同台账的企业来说，是一次务实的权限与安全提醒。",
-      "tags": ["网络安全", "企业合规", "ERP"],
+      "tags": [
+        "网络安全",
+        "企业合规",
+        "ERP"
+      ],
       "url": "https://aa.com.tr/en/asia-pacific/china-urges-firms-to-strengthen-cyber-defenses-against-ai-assisted-theft/4174720"
     },
     {
-      "id": "smashing-ui-liquid-glass",
+      "id": "scmp-local-hitech",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 中国经济",
+      "date": "2026-12-29",
+      "duration": "深度分析",
+      "title": "地方政府重复投资，是否正在稀释高科技产业雄心？",
+      "summary": "聚焦低空经济与新兴制造赛道中各地一窝蜂补贴与产能内卷问题，折射出 2027 年财政约束下地方招商与产业政策的转向压力。",
+      "tags": [
+        "中国经济",
+        "地方财政",
+        "产业政策"
+      ],
+      "url": "https://www.scmp.com/economy/china-economy/article/3379678/are-chinas-hi-tech-industrial-ambitions-risk-wasteful-local-investment"
+    },
+    {
+      "id": "rss-9c96e181c491",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "id": "rss-fc90148f9ff7",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Codrops (交互与动效)",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
+      "summary": "How a project started by Fabrice Bellard in 2000 became a cornerstone of digital media, and the people and community behind it.",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/"
+    },
+    {
+      "id": "rss-a019819d32d3",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Cloudy",
+      "summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/cloudy-7"
+    },
+    {
+      "id": "rss-c3121311bd95",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "summary": "Open-source AI agent for secure computer automation Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/nvidia"
+    },
+    {
+      "id": "rss-a32bbd3728fc",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-28",
+      "duration": "RSS 订阅",
+      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+      "summary": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/"
+    },
+    {
+      "id": "yt-copilot-selftest",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · GitHub",
+      "date": "2026-12-28",
+      "duration": "新发布",
+      "title": "用 GitHub Copilot 自动化构建会「自我测试」的网页应用",
+      "summary": "演示最新 AI Agent 编程循环如何自动写代码、跑测试、修 bug 并验证页面表现，有助于理解中小团队怎么用少量人力维护内部工具。",
+      "tags": [
+        "AI Agent",
+        "内部工具",
+        "自动化测试"
+      ],
+      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E"
+    },
+    {
+      "id": "wallpaper-oppo-photo",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Wallpaper*",
+      "date": "2026-12-28",
+      "duration": "视觉欣赏",
+      "title": "OPPO 摄影奖 2026：移动影像构图与视觉叙事的变化",
+      "summary": "从获奖作品观察当下日常光影、街头几何构图与人物情绪表达的新取向，适合用来校准审美与平面构图直觉。",
+      "tags": [
+        "摄影构图",
+        "平面灵感",
+        "视觉"
+      ],
+      "url": "https://www.wallpaper.com/art/photography/oppo-photography-awards-2026"
+    },
+    {
+      "id": "scmp-china-ai-law",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 中国政治",
+      "date": "2026-12-28",
+      "duration": "重点政策",
+      "title": "中国最高立法机构开始审议首部综合性人工智能法草案",
+      "summary": "标志着国内 AI 治理从分散的部门规章迈向更高层级的综合立法阶段，未来将直接影响企业合规边界、数据安全与 AI 应用准入。",
+      "tags": [
+        "中国政治",
+        "AI 立法",
+        "监管政策"
+      ],
+      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+    },
+    {
+      "id": "scmp-trump-chip-bill",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP · 美国政治",
+      "date": "2026-12-28",
+      "duration": "时事快讯",
+      "title": "特朗普意外表态：不会签署对华芯片法案，但将任其生效",
+      "summary": "释放出美国国内对科技限制法案的微妙博弈信号，涉及未来一年半导体供应链预期与中美科技议题的谈判节奏。",
+      "tags": [
+        "美国政治",
+        "芯片法案",
+        "国际时事"
+      ],
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
+    },
+    {
+      "id": "rss-d5ae79567f8b",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-27",
+      "duration": "RSS 订阅",
+      "title": "Dinghy Chat",
+      "summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/dinghy-2"
+    },
+    {
+      "id": "rss-3f1f05aa9080",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Product Hunt",
+      "date": "2026-12-25",
+      "duration": "RSS 订阅",
+      "title": "Wee Woo",
+      "summary": "A security guard for your MacBook Discussion | Link",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.producthunt.com/products/wee-woo"
+    },
+    {
+      "id": "rss-862f603a8311",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Codrops (交互与动效)",
+      "date": "2026-12-24",
+      "duration": "RSS 订阅",
+      "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
+      "summary": "Our picks from the newest Discover entries, from webcam kitesurfing to a font that highlights code.",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/"
+    },
+    {
+      "id": "rss-dec6fb6c3dbc",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Codrops (交互与动效)",
+      "date": "2026-12-23",
+      "duration": "RSS 订阅",
+      "title": "From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage",
+      "summary": "How scenes designed with Geometry Nodes in Blender become small JSON recipes, rebuilt in Three.js on one shared canvas.",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://tympanus.net/codrops/2026/12/23/clipo/"
+    },
+    {
+      "id": "rss-3885bbe86015",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Codrops (交互与动效)",
+      "date": "2026-12-23",
+      "duration": "RSS 订阅",
+      "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+      "summary": "Rebuilding The Monolith's composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it.",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://tympanus.net/codrops/2026/12/22/the-spark/"
+    },
+    {
+      "id": "rss-c1aa7547044a",
       "topic": "ui",
       "platform": "设计媒体",
       "source": "Smashing Magazine",
-      "date": "2026-12-11",
-      "duration": "UI 专栏",
-      "title": "超越扁平化：从玻璃拟态、Liquid Glass 到高交互体验",
-      "summary": "梳理从拟物、扁平、新拟态到 Liquid Glass 的演进逻辑，并分析不同质感风格在可用性、信息层级和无障碍体验上的组合方案。",
-      "tags": ["UI 趋势", "Liquid Glass", "可用性"],
-      "url": "https://www.smashingmagazine.com/category/ui/"
+      "date": "2026-12-22",
+      "duration": "RSS 订阅",
+      "title": "Designing AI Recommendations Users Can Own",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article intr…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+    },
+    {
+      "id": "rss-f7ff187811a4",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Fireship",
+      "date": "2026-12-22",
+      "duration": "视频更新",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "summary": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what t…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+    },
+    {
+      "id": "yt-12-ai-workflows",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · 自动化评测",
+      "date": "2026-12-22",
+      "duration": "视频速览",
+      "title": "12 款 AI 工作流工具从 S 到 F 分级横评（2026 年 12 月）",
+      "summary": "对比 n8n、Make、Activepieces 等主流自动化工具在复杂多步流程、自托管成本与容错维护上的真实取舍，适合企业评估是否内部部署自动化。",
+      "tags": [
+        "工作流",
+        "n8n",
+        "成本评估"
+      ],
+      "url": "https://www.youtube.com/watch?v=w5GxaufLnoU"
+    },
+    {
+      "id": "yt-fintech-founders",
+      "topic": "business",
+      "platform": "YouTube",
+      "source": "YouTube · 创业思考",
+      "date": "2026-12-22",
+      "duration": "书籍精讲",
+      "title": "为什么新入局者总能在成熟行业里撕开口子？（创业者复盘）",
+      "summary": "大公司擅长在既有模式里渐进优化，而没有历史包袱的新团队可以从零重构流程。很适合传统行业管理者用来反向体检自家流程。",
+      "tags": [
+        "创业思维",
+        "流程重构",
+        "竞争壁垒"
+      ],
+      "url": "https://www.youtube.com/watch?v=RUgfIcx98Ic"
+    },
+    {
+      "id": "rss-f4d2d702a39f",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Fireship",
+      "date": "2026-12-21",
+      "duration": "视频更新",
+      "title": "Did Anthropic just kill Rust?",
+      "summary": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship Anthropic…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
+    },
+    {
+      "id": "anthropic-ai-research",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Anthropic Research",
+      "date": "2026-12-21",
+      "duration": "6 min 读",
+      "title": "Anthropic 报告：AI 正在如何改变 AI 研发本身",
+      "summary": "第一手披露 AI 辅助训练、工具开发与基础设施调优的真实影响，能帮助管理者看清下一代模型迭代速度为何继续加快。",
+      "tags": [
+        "前沿研究",
+        "行业趋势"
+      ],
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
     },
     {
       "id": "awwwards-microinteractions",
@@ -122,7 +634,11 @@
       "duration": "灵感图库",
       "title": "2026 年末精选：微交互（Microinteractions）标杆网页合集",
       "summary": "汇聚近期获奖网站中的细腻悬停反馈、滚动联动与转场小细节，休息时翻几分钟就很容易找到可复用到自家网页的小巧思。",
-      "tags": ["微交互", "动效灵感", "网页设计"],
+      "tags": [
+        "微交互",
+        "动效灵感",
+        "网页设计"
+      ],
       "url": "https://www.awwwards.com/websites/microinteractions/"
     },
     {
@@ -134,32 +650,12 @@
       "duration": "工具榜单",
       "title": "3D 与动效小工具口碑榜：Jitter、Spline、LottieFiles 等",
       "summary": "整理了社区高评分的网页动效与轻量 3D 工具，包括 Jitter（快速做产品动效视频）、Lottielab（交互状态机动画）与 Recraft 平面生成。",
-      "tags": ["动效工具", "小工具", "3D"],
+      "tags": [
+        "动效工具",
+        "小工具",
+        "3D"
+      ],
       "url": "https://www.producthunt.com/categories/3d-animation"
-    },
-    {
-      "id": "framer-mcp-inspiration",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Framer Blog",
-      "date": "2026-12-15",
-      "duration": "灵感专题",
-      "title": "Framer 创意合集：AI 设计代理、MCP 与悬停动效案例",
-      "summary": "包含团队如何把 MCP、Slack 代理接入网站管理流程，以及 12 种提升转化与质感的 hover 动效与排版组件示例。",
-      "tags": ["Framer", "MCP", "网页排版"],
-      "url": "https://www.framer.com/blog/inspiration"
-    },
-    {
-      "id": "pinterest-predicts-2027",
-      "topic": "design",
-      "platform": "Pinterest",
-      "source": "Pinterest Newsroom",
-      "date": "2026-12-17",
-      "duration": "年度报告",
-      "title": "Pinterest Predicts™ 2027：下一年的审美与生活方式趋势",
-      "summary": "基于平台搜索数据预测的年度趋势报告，强调“模拟/线下社交空间”“去数字疲惫的手作感”与更有辨识度的视觉色彩语言。",
-      "tags": ["Pinterest", "年度趋势", "视觉审美"],
-      "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/"
     },
     {
       "id": "archdaily-interior-2026",
@@ -170,20 +666,42 @@
       "duration": "空间回顾",
       "title": "不止于“完工那一刻”：2026 室内设计的 5 条核心脉络",
       "summary": "讨论空间美学如何从拍照好看转向“经得起时间使用与变化”：克制色调、自然材质、柔和光线以及灵活可变的功能分区。",
-      "tags": ["空间美学", "室内设计", "材质"],
+      "tags": [
+        "空间美学",
+        "室内设计",
+        "材质"
+      ],
       "url": "https://www.archdaily.com/1189836/beyond-the-finished-room-five-interior-design-threads-of-2026"
     },
     {
-      "id": "wallpaper-oppo-photo",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "Wallpaper*",
-      "date": "2026-12-28",
-      "duration": "视觉欣赏",
-      "title": "OPPO 摄影奖 2026：移动影像构图与视觉叙事的变化",
-      "summary": "从获奖作品观察当下日常光影、街头几何构图与人物情绪表达的新取向，适合用来校准审美与平面构图直觉。",
-      "tags": ["摄影构图", "平面灵感", "视觉"],
-      "url": "https://www.wallpaper.com/art/photography/oppo-photography-awards-2026"
+      "id": "rss-e53d259b9224",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Fireship",
+      "date": "2026-12-18",
+      "duration": "视频更新",
+      "title": "Computers have 11 years left to learn how to count...",
+      "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=I0wufgGa6VI"
+    },
+    {
+      "id": "yt-n8n-founder",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Nate Herk",
+      "date": "2026-12-18",
+      "duration": "深度访谈",
+      "title": "n8n 创始人谈：为什么传统死板的工作流正在失效？",
+      "summary": "探讨工作流如何从固定连线转向“出错可自检、可自愈”的智能体架构，视角非常贴近真实企业落地自动化时的痛点。",
+      "tags": [
+        "趋势洞察",
+        "智能体",
+        "工作流"
+      ],
+      "url": "https://www.youtube.com/watch?v=DjeNKby4peY"
     },
     {
       "id": "hellogrowth-ai-biz",
@@ -194,20 +712,118 @@
       "duration": "商业简报",
       "title": "2026 年 12 月 AI 商业动态时间线：对企业意味着什么？",
       "summary": "浓缩本月主流办公与 AI 产品变化（跨应用协作、对话与工作流合并等），从老板和团队负责人角度拆解哪些变化值得跟进、哪些只需观望。",
-      "tags": ["商业趋势", "AI 落地", "组织效率"],
+      "tags": [
+        "商业趋势",
+        "AI 落地",
+        "组织效率"
+      ],
       "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
     },
     {
-      "id": "yt-fintech-founders",
-      "topic": "business",
+      "id": "rss-79e9f19661a0",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-17",
+      "duration": "RSS 订阅",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+    },
+    {
+      "id": "yt-5-free-ai",
+      "topic": "ai",
       "platform": "YouTube",
-      "source": "YouTube · 创业思考",
-      "date": "2026-12-22",
-      "duration": "书籍精讲",
-      "title": "为什么新入局者总能在成熟行业里撕开口子？（创业者复盘）",
-      "summary": "大公司擅长在既有模式里渐进优化，而没有历史包袱的新团队可以从零重构流程。很适合传统行业管理者用来反向体检自家流程。",
-      "tags": ["创业思维", "流程重构", "竞争壁垒"],
-      "url": "https://www.youtube.com/watch?v=RUgfIcx98Ic"
+      "source": "YouTube · 效率实测",
+      "date": "2026-12-17",
+      "duration": "实操清单",
+      "title": "5 个免费自动化日常繁琐工作的 AI 流程（避坑版）",
+      "summary": "逐一实测无隐藏收费门槛的日常办公 AI 工作流，并指出其中 1 个看似省事其实容易踩坑的常见做法。",
+      "tags": [
+        "免费工具",
+        "办公效率",
+        "避坑"
+      ],
+      "url": "https://www.youtube.com/watch?v=RJciX-LrcD8"
+    },
+    {
+      "id": "pinterest-predicts-2027",
+      "topic": "design",
+      "platform": "Pinterest",
+      "source": "Pinterest Newsroom",
+      "date": "2026-12-17",
+      "duration": "年度报告",
+      "title": "Pinterest Predicts™ 2027：下一年的审美与生活方式趋势",
+      "summary": "基于平台搜索数据预测的年度趋势报告，强调“模拟/线下社交空间”“去数字疲惫的手作感”与更有辨识度的视觉色彩语言。",
+      "tags": [
+        "Pinterest",
+        "年度趋势",
+        "视觉审美"
+      ],
+      "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027-us/"
+    },
+    {
+      "id": "rss-8d8b41273260",
+      "topic": "ai",
+      "platform": "YouTube",
+      "source": "YouTube · Fireship",
+      "date": "2026-12-16",
+      "duration": "视频更新",
+      "title": "Jensen's worst month just got even worse...",
+      "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtool…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo"
+    },
+    {
+      "id": "rss-57ec1dc4f00e",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-15",
+      "duration": "RSS 订阅",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+    },
+    {
+      "id": "framer-mcp-inspiration",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Framer Blog",
+      "date": "2026-12-15",
+      "duration": "灵感专题",
+      "title": "Framer 创意合集：AI 设计代理、MCP 与悬停动效案例",
+      "summary": "包含团队如何把 MCP、Slack 代理接入网站管理流程，以及 12 种提升转化与质感的 hover 动效与排版组件示例。",
+      "tags": [
+        "Framer",
+        "MCP",
+        "网页排版"
+      ],
+      "url": "https://www.framer.com/blog/inspiration"
+    },
+    {
+      "id": "smashing-ui-liquid-glass",
+      "topic": "ui",
+      "platform": "设计媒体",
+      "source": "Smashing Magazine",
+      "date": "2026-12-11",
+      "duration": "UI 专栏",
+      "title": "超越扁平化：从玻璃拟态、Liquid Glass 到高交互体验",
+      "summary": "梳理从拟物、扁平、新拟态到 Liquid Glass 的演进逻辑，并分析不同质感风格在可用性、信息层级和无障碍体验上的组合方案。",
+      "tags": [
+        "UI 趋势",
+        "Liquid Glass",
+        "可用性"
+      ],
+      "url": "https://www.smashingmagazine.com/category/ui/"
     },
     {
       "id": "yt-trust-revenue",
@@ -218,56 +834,68 @@
       "duration": "管理演讲",
       "title": "如何建立真正能带来营收的客户信任？",
       "summary": "核心观点直白：明确说出“我是谁、我不服务谁”，把口碑案例透明化，让企业在信息过载的时代成为客户首选的可靠来源。",
-      "tags": ["B2B 增长", "品牌信任", "管理演讲"],
+      "tags": [
+        "B2B 增长",
+        "品牌信任",
+        "管理演讲"
+      ],
       "url": "https://www.youtube.com/watch?v=SFfan-wNDh8"
     },
     {
-      "id": "scmp-china-ai-law",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 中国政治",
-      "date": "2026-12-28",
-      "duration": "重点政策",
-      "title": "中国最高立法机构开始审议首部综合性人工智能法草案",
-      "summary": "标志着国内 AI 治理从分散的部门规章迈向更高层级的综合立法阶段，未来将直接影响企业合规边界、数据安全与 AI 应用准入。",
-      "tags": ["中国政治", "AI 立法", "监管政策"],
-      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+      "id": "rss-52566a7b73ba",
+      "topic": "ui",
+      "platform": "YouTube",
+      "source": "YouTube · DesignCourse",
+      "date": "2026-10-12",
+      "duration": "视频更新",
+      "title": "FAST Video Voice Dubbing in Multiple Languages with ElevenCreative",
+      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- The best use of AI in content creation isn't doing it all for you. It's fix…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=plM_uqendqM"
     },
     {
-      "id": "scmp-rare-earths",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 外交观察",
-      "date": "2026-12-29",
-      "duration": "今日头条",
-      "title": "分析：“比稀土更强”——中方应对对华博弈的多元反制工具",
-      "summary": "结合最新政府数据与外交表态，分析除了稀土出口管制之外，中国在供应链与经贸反制层面仍握有哪些筹码及可能的外溢影响。",
-      "tags": ["中美关系", "供应链", "宏观研判"],
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+      "id": "rss-31cf1e57fdd0",
+      "topic": "ui",
+      "platform": "YouTube",
+      "source": "YouTube · DesignCourse",
+      "date": "2026-10-11",
+      "duration": "视频更新",
+      "title": "Full Control AI Video Editing with Elevenlabs Studio V4",
+      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- I just added SPEEDPOOL to FusionCue, my live ball-tracking projection app f…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=FAYQieRN5BY"
     },
     {
-      "id": "scmp-local-hitech",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 中国经济",
-      "date": "2026-12-29",
-      "duration": "深度分析",
-      "title": "地方政府重复投资，是否正在稀释高科技产业雄心？",
-      "summary": "聚焦低空经济与新兴制造赛道中各地一窝蜂补贴与产能内卷问题，折射出 2027 年财政约束下地方招商与产业政策的转向压力。",
-      "tags": ["中国经济", "地方财政", "产业政策"],
-      "url": "https://www.scmp.com/economy/china-economy/article/3379678/are-chinas-hi-tech-industrial-ambitions-risk-wasteful-local-investment"
+      "id": "rss-6cb5f704edb1",
+      "topic": "ui",
+      "platform": "YouTube",
+      "source": "YouTube · DesignCourse",
+      "date": "2026-09-14",
+      "duration": "视频更新",
+      "title": "Elevenlabs MCP + Claude is the Ultimate Creative Unlock",
+      "summary": "https://try.elevenlabs.io/designcourse - Get 10,000 free credits from Elevenlabs! -- Hey all, today I'm showing you exactly how I've used the Elevenlabs MCP ser…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=SdumUqJ3EN0"
     },
     {
-      "id": "scmp-trump-chip-bill",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 美国政治",
-      "date": "2026-12-28",
-      "duration": "时事快讯",
-      "title": "特朗普意外表态：不会签署对华芯片法案，但将任其生效",
-      "summary": "释放出美国国内对科技限制法案的微妙博弈信号，涉及未来一年半导体供应链预期与中美科技议题的谈判节奏。",
-      "tags": ["美国政治", "芯片法案", "国际时事"],
-      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
+      "id": "rss-c313ec07e015",
+      "topic": "ui",
+      "platform": "YouTube",
+      "source": "YouTube · DesignCourse",
+      "date": "2026-07-29",
+      "duration": "视频更新",
+      "title": "Demo video of my most ambitious product",
+      "summary": "Hey all, I wanted to share what has consumed most of my life this year. I'm very close to release, the discord server I've setup has nearly 60 users in it, many…",
+      "tags": [
+        "YouTube"
+      ],
+      "url": "https://www.youtube.com/watch?v=_UYUAaAfvdA"
     }
   ]
 }
