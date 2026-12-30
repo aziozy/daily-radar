@@ -1,7 +1,7 @@
 {
-  "issue": 1,
-  "updated_date": "2026-12-29",
-  "updated_at": "2026-12-29 22:03 CST",
+  "issue": 2,
+  "updated_date": "2026-12-30",
+  "updated_at": "2026-12-30 09:52 CST",
   "ok_sources": [
     "Roger Ebert (经典与新片影评)",
     "The Guardian 电影推荐",
@@ -43,14 +43,408 @@
   ],
   "items": [
     {
+      "id": "rss-310b44ea2ff5",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "回顾：考特尼 2026 年最喜欢的 10 部原创电影配乐",
+      "summary": "今年上映了许多出色的电影，同样出色的配乐也引起了共鸣。是否无缝融入电影的结构中……",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.firstshowing.net/2026/top-10-favorite-original-film-scores-of-2026/",
+      "subtag": "热映/热播",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/bestscores26maincimgbigsvtsr1.jpg"
+    },
+    {
+      "id": "rss-b2e2fa372ac9",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "关于尤拉·鲍里索夫 (Yura Borisov) 饰演伊利亚·苏茨克维尔 (Ilya Sutskever) 主演《人工》的新宣传片",
+      "summary": "“他非常深刻地理解了伊利亚·苏茨克韦尔的这种纯真。”目前正在部分影院上映，更多影片将于一月上映。必看！",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.firstshowing.net/2026/new-promo-about-yura-borisov-as-ilya-sutskever-starring-in-artificial/",
+      "subtag": "热映/热播",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/artificialyurapromomainimgtsr01.jpg"
+    },
+    {
+      "id": "rss-092e3cdd9e68",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "观看：帕特里克和凯尔的 2026 年 25 部最佳电影 - 完整视频倒计时",
+      "summary": "“湖底有一个洞，电影就是从那里来的……” 📼 年度最佳电影的新视频倒计时。当我们等待大卫·埃利希时……",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.firstshowing.net/2026/patrick-kyles-25-best-films-of-2026-countdown/",
+      "subtag": "热映/热播",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/patrickkylebest26vidmainimgtsr1.jpg"
+    },
+    {
+      "id": "rss-96fc13c978ba",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "IndieWire 公布未来电影制作视频大赛结果 — 观看获奖者",
+      "summary": "获奖者将获得奖学金，参加我们在戛纳、威尼斯、奥斯汀或伦敦举办的电影制作未来强化课程之一——申请仍然对所有…",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/",
+      "subtag": "热映/热播"
+    },
+    {
+      "id": "rss-8da71e182f03",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "国会正在召集人工智能领导人讨论安全问题——什么时候会对好莱坞产生影响？",
+      "summary": "达里奥·阿莫迪、埃隆·马斯克、马克·扎克伯格、山姆·奥尔特曼和桑达尔·皮查伊都将受到即将上任的民主党领导的国会的盘问。",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/",
+      "subtag": "热映/热播"
+    },
+    {
+      "id": "rss-0d5155a0b0df",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-30",
+      "duration": "即将上线",
+      "title": "《哈利·波特》系列打破了 HBO Max 的收视记录——但这些数字还能保持魔力吗？",
+      "summary": "《哈利·波特与魔法石》圣诞首映吸引了 4680 万跨平台观众，远远超过《龙之屋》。",
+      "tags": [
+        "影视推荐",
+        "即将上线"
+      ],
+      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
+      "subtag": "即将上线"
+    },
+    {
+      "id": "rss-38d5af2ec890",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-30",
+      "duration": "热映/热播",
+      "title": "《魔发奇缘》将老派动画与新技巧融为一体，让你对阿尔茨海默氏症又哭又笑",
+      "summary": "导演利亚·尼尔森 (Leah Nelson) 向 IndieWire 讲述如何将莎拉·莱维特 (Sarah Leavitt) 的个人图画小说变为现实。",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/",
+      "subtag": "热映/热播"
+    },
+    {
+      "id": "rss-3935416eb397",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "ChatGPT 不是你的朋友",
+      "summary": "文章网址：http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html 评论网址：https://news.ycombinator.com/item?id=51112813...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+    },
+    {
+      "id": "rss-b79a684c7302",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "哎呀，他们又这么做了",
+      "summary": "文章网址：https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6 评论网址：https://news.ycombinator.com/item?id=51112272 积分：...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6"
+    },
+    {
+      "id": "rss-46ddb5d571c3",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "祝 Krebsonsecurity.com 17 岁生日快乐",
+      "summary": "文章网址：https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ 评论网址：https://news.ycombinator.com/item?id=51111927 积分：...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+    },
+    {
+      "id": "rss-a94292768676",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "为什么每个人都制作同样的游戏？",
+      "summary": "文章网址：https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ 评论网址：https://news.ycombinator.com/item?id=51110905 积分：275 # 评论：…",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+    },
+    {
+      "id": "rss-fe00794231f4",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+      "summary": "如果您认为有什么事情是私人的，请询问 Alexandr Wang 今天过得怎么样。",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    },
+    {
+      "id": "rss-64ebc72ed8fe",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
+      "summary": "以下是我们最喜欢的一些项目列表，涵盖网络安全和国防、人工智能、电动汽车和自动驾驶汽车、风险投资和气候技术。",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "id": "rss-9228559bb965",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图",
+      "summary": "小鹏汽车创始人兼首席执行官何小鹏告诉 TechCrunch，他预计该公司的人形机器人业务将比汽车业务产生更多的利润……",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    },
+    {
+      "id": "rss-7bb400675315",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人",
+      "summary": "在过去的几年里，英伟达利用其不断膨胀的财富投资了 100 多家人工智能初创公司。以下是这家半导体巨头最大的投资。",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    },
+    {
+      "id": "rss-6cbecc248be4",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "特奥多罗·加西亚 I / Estudio PB。",
+      "summary": "Chacarita 是位于布宜诺斯艾利斯市中心的一个街区，由于其在城市网格中的位置，其特点是混合和重叠……",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191087/teodoro-garcia-i-estudio-pb"
+    },
+    {
+      "id": "rss-603983880fd2",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "RR 住宅 / Fernandes Atem Arquitetos",
+      "summary": "场地的形状和地形对于确定 RR House 的设计理念具有决定性作用。通过深度三分之一的锐利切割，我们……",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191021/rr-house-fernandes-atem-arquitetos"
+    },
+    {
+      "id": "rss-b3712428d3c0",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "Dezeen (设计灵感)",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "贝尔德建筑师事务所在缅因州的艺术家校园创造了“令人振奋的工作空间”",
+      "summary": "埃利斯-博勒加德基金会的净零园区以绿色屋顶和大型天窗为特色，美国工作室 Baird Architects 设计该基金会的目的是产生...",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/baird-architects-ellis-bureagard-foundation-maine_dezeen_2364_sq-1024x1024.jpg"
+    },
+    {
+      "id": "rss-ed12b7c7e913",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "五角大楼警告称，中国的军力建设增加了美国及其盟国的危机风险",
+      "summary": "北京的快速军事集结正在加大华盛顿及其盟友发生冲突的风险，尽管美国强调无意发生冲突……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/e567b0fe-65aa-48db-a09e-6c98726c0bba_83e80ba2.jpg?itok=neTwmXZw&v=1798589685"
+    },
+    {
+      "id": "rss-da89a951ea04",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "中国年轻官员警告要把党和国家置于事业之上",
+      "summary": "年轻的中国官员被告知不要把自己的事业置于公共服务之上，共产党的喉舌警告说，这会挫败他们的雄心……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/0a16f6f4-4632-4ad6-84ec-27c5d0858bf1_25db2db5.jpg?itok=Y290r_V6&v=1798533837"
+    },
+    {
+      "id": "rss-ffb34c12d5bf",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "美国国会对中国态度强硬，但通过的法案寥寥无几",
+      "summary": "在共和党执政的两年（周日中午结束）期间，对抗中国是美国国会众多委员会的一个主要主题。但仅...",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3379735/us-congress-talked-tough-china-passed-few-bills",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/0f6206a0-c151-4927-ab27-4b9fbced1335_f794b820.jpg?itok=DnpEEtMi&v=1798583480"
+    },
+    {
+      "id": "rss-37f06544a69c",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "马斯克、扎克伯格、奥特曼等人将面临美国国会人工智能听证会",
+      "summary": "美国领先的人工智能高管，包括埃隆·马斯克、马克·扎克伯格和萨姆·奥尔特曼，将于二月份在全球范围内向立法者作证……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/3756b684-46ab-4d23-ab4f-1f6e0862b176_f0543493.jpg?itok=LyLYy1uh&v=1798581602"
+    },
+    {
+      "id": "rss-e326d4873633",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
+      "summary": "BBC中文訪問研究中美關係及拉丁美洲事務專家，梳理中古兩國關係連結，分析美國軍事行動背後的戰略考量及其潛在影響。",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ac/live/81488290-0395-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+      "id": "rss-b9abaa86ccb5",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "BBC 中文",
+      "date": "2026-12-30",
+      "duration": "RSS 订阅",
+      "title": "國安案件判決、宏福苑追責、五年規劃——2026港澳年終回顧",
+      "summary": "2026年，「國家安全」仍是香港及澳門的主軸；宏福苑大火的影響亦貫穿全年。與此同時，香港逐步趨向融入中國策略。",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b89c/live/7a8e0e80-feb2-11f1-9254-ef00a0bb8b1e.jpg"
+    },
+    {
+      "id": "rss-f7e662a06c4c",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "Roger Ebert (经典与新片影评)",
+      "date": "2026-12-29",
+      "duration": "老片/老剧",
+      "title": "2026 年 10 部最佳恐怖片",
+      "summary": "今年的恐怖经典作品从僵尸到狼人再到学术研究（到研究生的无聊），无所不包。",
+      "tags": [
+        "影视推荐",
+        "老片/老剧"
+      ],
+      "url": "https://www.rogerebert.com/features/the-10-best-horror-films-of-2026",
+      "subtag": "老片/老剧",
+      "image": "https://www.rogerebert.com/wp-content/uploads/2026/12/28ylbonetemple_sony.jpg"
+    },
+    {
+      "id": "rss-45c654f3fd04",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "The Guardian 电影推荐",
+      "date": "2026-12-29",
+      "duration": "热映/热播",
+      "title": "埃尔西诺捏造的伊恩·查尔斯森和德里克·贾曼之间的和解是对艺术许可的滥用",
+      "summary": "出色的领导表现和良好的意图并不能消除这种对他们后果的不诚实的描述。令人高兴的是，另一部即将上映的电影采取了不同的方式……",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+      "subtag": "热映/热播",
+      "image": "https://i.guim.co.uk/img/media/b0da5736813f34e28c5bd723f41920546bae10b1/988_0_1503_1204/master/1503.jpg?width=140&quality=85&auto=format&fit=max&s=4164f03996664a60ddeb47a75f60f979"
+    },
+    {
       "id": "rss-ae50c91a2375",
       "topic": "drama",
       "platform": "影视推荐",
       "source": "The Guardian 电影推荐",
       "date": "2026-12-29",
       "duration": "即将上线",
-      "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-      "summary": "Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over t…",
+      "title": "怪物决斗、科技兄弟和血腥财产：2027 年值得期待的 30 部电影",
+      "summary": "哥斯拉和金刚一决高下，OpenAI 得到了社交网络的待遇，凶残的邪恶正在酝酿之中。我们精选了今年以来在英国影院上映的最佳电影……",
       "tags": [
         "影视推荐",
         "即将上线"
@@ -66,8 +460,8 @@
       "source": "The Guardian 电影推荐",
       "date": "2026-12-29",
       "duration": "热映/热播",
-      "title": "Why 2026 was the best year for gamer cinema yet",
-      "summary": "Movies this year have often felt like games, and the trend will continue with Zelda and Elden Ring adaptations For decades, movies and video games were anything…",
+      "title": "为什么 2026 年是游戏玩家影院迄今为止最好的一年",
+      "summary": "今年的电影常常给人一种游戏的感觉，而这种趋势将随着《塞尔达传说》和《埃尔登指环》的改编而继续下去。几十年来，电影和电子游戏就是一切……",
       "tags": [
         "影视推荐",
         "热映/热播"
@@ -77,251 +471,21 @@
       "image": "https://i.guim.co.uk/img/media/092ee6463c71fa2874f8a4e4247487b30c0cdace/271_0_1283_1027/master/1283.jpg?width=140&quality=85&auto=format&fit=max&s=23b42b951e50b33de9fc30ad16710655"
     },
     {
-      "id": "rss-45c654f3fd04",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "The Guardian 电影推荐",
-      "date": "2026-12-29",
-      "duration": "热映/热播",
-      "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
-      "summary": "A fine lead performance and good intentions can’t undo the disingenuousness of this account of their fallout. Happily, another film on the horizon takes a diffe…",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
-      "subtag": "热映/热播",
-      "image": "https://i.guim.co.uk/img/media/b0da5736813f34e28c5bd723f41920546bae10b1/988_0_1503_1204/master/1503.jpg?width=140&quality=85&auto=format&fit=max&s=4164f03996664a60ddeb47a75f60f979"
-    },
-    {
-      "id": "rss-531abe674bd1",
+      "id": "rss-812e04411f06",
       "topic": "drama",
       "platform": "影视推荐",
       "source": "FirstShowing (新片预告)",
       "date": "2026-12-29",
       "duration": "即将上线",
-      "title": "Classic Trailer Rewatch: Sci-Fi 'Serenity' w/ Nathan Fillion 35mm Scan",
-      "summary": "\"So here's us... on the raggedy edge...\" Take a trip back to the early 2000s revisiting this sci-fi movie based on a cult fave sci-fi series. Back in 2005, Joss…",
+      "title": "侯孝贤《再见南方，再见》4K 全新预告片",
+      "summary": "“当暴徒不适合你。”剑锋影业将于 2027 年 1 月起在院线重新上映这部台湾经典之作。《再见南方，再见》广受好评……",
       "tags": [
         "影视推荐",
         "即将上线"
       ],
-      "url": "https://www.firstshowing.net/2026/classic-trailer-rewatch-sci-fi-serenity-with-nathan-fillion-35mm-scan/",
+      "url": "https://www.firstshowing.net/2026/new-trailer-for-hou-hsiao-hsiens-goodbye-south-goodbye-in-4k/",
       "subtag": "即将上线",
-      "image": "https://media2.firstshowing.net/firstshowing/img18/serenityposterbluemainimgbigtsr2.jpg"
-    },
-    {
-      "id": "rss-a3621713e386",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "FirstShowing (新片预告)",
-      "date": "2026-12-29",
-      "duration": "热映/热播",
-      "title": "Watch: 'The Blue Cat' Gorgeous 2D Animated Short Made at Gobelins",
-      "summary": "\"Why don't we go camping again soon?\" Look at this big guy! What a cutie! Another wonderful new short film from students at the animation school Gobelins in Par…",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.firstshowing.net/2026/watch-the-blue-cat-gorgeous-2d-animated-short-made-at-gobelins/",
-      "subtag": "热映/热播",
-      "image": "https://media2.firstshowing.net/firstshowing/img18/lechatbleupostershortbigimgtsr.jpg"
-    },
-    {
-      "id": "rss-38c3985146d1",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "FirstShowing (新片预告)",
-      "date": "2026-12-29",
-      "duration": "即将上线",
-      "title": "Another Intense Teaser for 'Wolf Cre3k' Wild Australian Horror Sequel",
-      "summary": "\"Welcome to Australia!\" He's back! Cineverse unveiled another new official teaser trailer for the latest Wolf Creek sequel now titled Wolf Cre3k. This intense A…",
-      "tags": [
-        "影视推荐",
-        "即将上线"
-      ],
-      "url": "https://www.firstshowing.net/2026/another-intense-teaser-for-wolf-cre3k-wild-australian-horror-sequel/",
-      "subtag": "即将上线",
-      "image": "https://media2.firstshowing.net/firstshowing/img18/wolfcreek3maintsrimgbigsvtsr2.jpg"
-    },
-    {
-      "id": "rss-d39f09d72fc4",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "FirstShowing (新片预告)",
-      "date": "2026-12-29",
-      "duration": "热映/热播",
-      "title": "Looking Back: '2026 in Film' Recap Reminds Us That Love's Out There",
-      "summary": "\"The truth is, if you've got a best friend, you won't even notice getting older...\" It's that time of year again! Right at the end of the year, wrapping up 12 m…",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.firstshowing.net/2026/looking-back-2026-in-film-recap-reminds-us-that-loves-out-there/",
-      "subtag": "热映/热播",
-      "image": "https://media2.firstshowing.net/firstshowing/img18/film2026recapteenievidmaintsr4.jpg?quality=98"
-    },
-    {
-      "id": "rss-c144d4081a64",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "IndieWire (电影与精品剧)",
-      "date": "2026-12-29",
-      "duration": "热映/热播",
-      "title": "Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development",
-      "summary": "Exclusive: The veteran executive had been at the company for nearly 10 years, starting as a founding member of its team.",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
-      "subtag": "热映/热播"
-    },
-    {
-      "id": "rss-4c80152e1897",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "IndieWire (电影与精品剧)",
-      "date": "2026-12-29",
-      "duration": "即将上线",
-      "title": "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim",
-      "summary": "Sony Music Entertainment Japan took down the fan-made film, which covered manga chapters set to be explored in upcoming theatrical films.",
-      "tags": [
-        "影视推荐",
-        "即将上线"
-      ],
-      "url": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
-      "subtag": "即将上线"
-    },
-    {
-      "id": "rss-20485aac450e",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "IndieWire (电影与精品剧)",
-      "date": "2026-12-29",
-      "duration": "热映/热播",
-      "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026",
-      "summary": "The Marvel mash-up needed just 10 days to pass up Christopher Nolan's epic in North America.",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
-      "subtag": "热映/热播"
-    },
-    {
-      "id": "rss-ebe0b999144b",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "IndieWire (电影与精品剧)",
-      "date": "2026-12-29",
-      "duration": "即将上线",
-      "title": "‘Artificial’ and ‘The Debut’ Highlight a Different Way Box Office Success Impacts the Awards Race",
-      "summary": "For awards contenders, a high per-screen average at the box office can translate into an over-performance on Oscar nominations morning.",
-      "tags": [
-        "影视推荐",
-        "即将上线"
-      ],
-      "url": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/",
-      "subtag": "即将上线"
-    },
-    {
-      "id": "rss-3c3a2a6cb5dc",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "Hacker News 精选",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-      "summary": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 19 # Comments: 4",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://github.com/constantterm/gln"
-    },
-    {
-      "id": "rss-cd103dbeb6bf",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "Hacker News 精选",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-    },
-    {
-      "id": "rss-711573dcb633",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "Hacker News 精选",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinat…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-    },
-    {
-      "id": "rss-ae13f8f54bb8",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "Hacker News 精选",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-    },
-    {
-      "id": "rss-a5afb46d3620",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "TechCrunch AI",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-    },
-    {
-      "id": "rss-89a3a6fec923",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "TechCrunch AI",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-    },
-    {
-      "id": "rss-c7432ebaf234",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "TechCrunch AI",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+      "image": "https://media2.firstshowing.net/firstshowing/img18/goodbyesouthgoodmainbigtsr1.jpg"
     },
     {
       "id": "rss-eb0a76b346a0",
@@ -330,8 +494,8 @@
       "source": "Smashing Magazine",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
-      "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in makin…",
+      "title": "手动 vs。自动化可访问性测试：每一项都让我失败的地方",
+      "summary": "优先考虑无障碍对每个人都有好处，从残疾人和非残疾人到企业和更广泛的社区。测试在制造过程中发挥着关键作用……",
       "tags": [
         "设计媒体"
       ],
@@ -339,60 +503,32 @@
       "image": "http://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
     },
     {
-      "id": "rss-422a5deeba67",
+      "id": "rss-22484c8aa11b",
       "topic": "design",
       "platform": "设计媒体",
       "source": "ArchDaily (空间与建筑)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
-      "summary": "Danish architecture practice Schmidt Hammer Lassen , together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner S…",
+      "title": "对圣查尔斯公爵宫殿的干预 / Bulnes + Elliott Architects",
+      "summary": "圣卡洛斯公爵宫位于特鲁希略市（卡塞雷斯）的历史中心。正如特鲁希略其他宫殿中常见的那样，它……",
       "tags": [
         "设计媒体"
       ],
-      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen"
+      "url": "https://www.archdaily.com/1191081/intervention-in-the-palace-of-the-dukes-of-san-carlos-bulnes-plus-elliott-arquitectos"
     },
     {
-      "id": "rss-3c09ce7cf6fc",
+      "id": "rss-2111c3c78196",
       "topic": "design",
       "platform": "设计媒体",
       "source": "ArchDaily (空间与建筑)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Inspire / Agence d’Architecture Bechu & Associés",
-      "summary": "At the entrance to La Défense, INSPIRE replaces a concrete-and-steel tower with a timber-frame office building, opening a new low-carbon path for the business d…",
+      "title": "报喜宫酒店 / Fragments",
+      "summary": "在里斯本市中心的圣安唐门街 (Rua das Portas de Santo Antão)，一座 18 世纪的宫殿与其 19 世纪的庞巴林 (Pombaline) 邻居普雷迪奥·诺布雷 (Prédio Nobre) 连在一起……",
       "tags": [
         "设计媒体"
       ],
-      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes"
-    },
-    {
-      "id": "rss-245877a27f2f",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "ArchDaily (空间与建筑)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "2027 Color Trends for Architecture Point to Earthy Greens and Muted Pinks",
-      "summary": "Alongside the Pantone Color Institute's annual announcement , major paint companies have shared their views on the color trends for 2027. These predictions serv…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.archdaily.com/1191046/2027-color-trends-for-architecture-point-to-earthy-greens-and-muted-pinks"
-    },
-    {
-      "id": "rss-3467cc488bdd",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "ArchDaily (空间与建筑)",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "The Best Architectural Drawings of 2026",
-      "summary": "As another year draws to a close, ArchDaily's team of curators is pleased to present a curated collection of the best architectural drawings published throughou…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.archdaily.com/1190741/the-best-architectural-drawings-of-2026"
+      "url": "https://www.archdaily.com/1191035/hotel-palacio-da-anunciada-fragmentos"
     },
     {
       "id": "rss-2a11109e44b5",
@@ -401,8 +537,8 @@
       "source": "Dezeen (设计灵感)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Dusapin & Associés Architectes unites stone farmhouse with oak extension in French countryside",
-      "summary": "French studio Dusapin & Associés Architectes has inserted an oak volume between two perpendicular farmhouse buildings to form this home in the countryside south…",
+      "title": "Dusapin & Associés Architectes 将法国乡村的石头农舍与橡木延伸部分结合在一起",
+      "summary": "法国工作室 Dusapin & Associés Architectes 在两座垂直的农舍建筑之间插入了一个橡木体块，在南部乡村形成了这座住宅……",
       "tags": [
         "设计媒体"
       ],
@@ -416,8 +552,8 @@
       "source": "Dezeen (设计灵感)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Biodesign meets collectible objects in the insect resin lights of Ori Orisun Merhav",
-      "summary": "Insect-made lac polymer is blown, shaped and 3D-printed into intricate layers by designer Ori Orisun Merhav, whose work occupies a rare space between biomateria…",
+      "title": "生物设计与 Ori Orisun Merhav 昆虫树脂灯中的收藏品相遇",
+      "summary": "设计师 Ori Orisun Merhav 将昆虫制成的紫胶聚合物吹塑、成型并 3D 打印成复杂的层，他的作品在生物材料之间占据了罕见的空间……",
       "tags": [
         "设计媒体"
       ],
@@ -431,8 +567,8 @@
       "source": "Dezeen (设计灵感)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
-      "summary": "Pavillon has designed a trapezoidal chalet in La Minerve, Quebec, based on memories from the childhood of Pavillon's founder that give it a \"distinctive aura\".…",
+      "title": "Pavillon 为纪念 20 世纪 70 年代被毁的小屋而设计了魁北克金属小屋",
+      "summary": "Pavillon 在魁北克省 La Minerve 设计了一座梯形小屋，基于 Pavillon 创始人童年的记忆，赋予它“独特的光环”。",
       "tags": [
         "设计媒体"
       ],
@@ -440,64 +576,19 @@
       "image": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg"
     },
     {
-      "id": "rss-3def70e576c5",
+      "id": "rss-419109a46284",
       "topic": "politics",
       "platform": "国际新闻",
-      "source": "SCMP 中国动态",
+      "source": "BBC 中文",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
-      "summary": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing…",
+      "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
+      "summary": "貝安德稱，英國政府尚未看到足以證明美國採取軍事行動有正當理由的證據。",
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/23b065f1-0b4d-41c7-afce-723048564c31_9de32824.jpg?itok=Du-0SGLb&v=1798541919"
-    },
-    {
-      "id": "rss-fadaa466c3e6",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP 中国动态",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
-      "summary": "China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academ…",
-      "tags": [
-        "国际新闻"
-      ],
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/b7670465-bb22-4cf3-a728-5d5228eaa0e6_3bdb3e85.jpg?itok=5a0xG-Gi&v=1798529289"
-    },
-    {
-      "id": "rss-06feb3f6beba",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP 中国动态",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
-      "summary": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost pro…",
-      "tags": [
-        "国际新闻"
-      ],
-      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/5446b463-31cc-4a95-9d86-628cfb2036b3_864a6e1f.jpg?itok=nW_M0Zaw&v=1798544012"
-    },
-    {
-      "id": "rss-72d7f6f7cf08",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP 中国动态",
-      "date": "2026-12-29",
-      "duration": "RSS 订阅",
-      "title": "China’s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
-      "summary": "One of China’s brightest physicists, whose work and influence helped turn Wuhan’s Optics Valley into a pillar of Beijing’s push for chip self-reliance, is under…",
-      "tags": [
-        "国际新闻"
-      ],
-      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/db0589f4-05c9-4390-9098-ca71150d5b8e_5ea70e9c.jpg?itok=RlceoRRa&v=1798537400"
+      "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14f8/live/27d23180-038f-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "rss-1d4604d2754b",
@@ -515,19 +606,350 @@
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg"
     },
     {
-      "id": "rss-419109a46284",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "BBC 中文",
+      "id": "rss-531abe674bd1",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-29",
+      "duration": "即将上线",
+      "title": "经典预告片重温：科幻片《宁静》，内森·菲利安 35 毫米扫描",
+      "summary": "“我们……在破烂的边缘……” 回到 2000 年代初，重温这部根据热门科幻系列改编的科幻电影。早在 2005 年，乔斯……",
+      "tags": [
+        "影视推荐",
+        "即将上线"
+      ],
+      "url": "https://www.firstshowing.net/2026/classic-trailer-rewatch-sci-fi-serenity-with-nathan-fillion-35mm-scan/",
+      "subtag": "即将上线",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/serenityposterbluemainimgbigtsr2.jpg"
+    },
+    {
+      "id": "rss-a3621713e386",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-29",
+      "duration": "热映/热播",
+      "title": "观看：Gobelins 制作的华丽 2D 动画短片“蓝猫”",
+      "summary": "“我们为什么不尽快再去露营呢？”看看这个大家伙！多可爱啊！来自帕里戈布兰动画学校学生的另一部精彩的新短片……",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.firstshowing.net/2026/watch-the-blue-cat-gorgeous-2d-animated-short-made-at-gobelins/",
+      "subtag": "热映/热播",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/lechatbleupostershortbigimgtsr.jpg"
+    },
+    {
+      "id": "rss-38c3985146d1",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-29",
+      "duration": "即将上线",
+      "title": "《Wolf Cre3k》野生澳大利亚恐怖续集的另一个激烈预告片",
+      "summary": "“欢迎来到澳大利亚！”他回来了！ Cineverse 发布了最新《Wolf Creek》续集的另一部新官方预告片，现已命名为《Wolf Cre3k》。这种强烈的A…",
+      "tags": [
+        "影视推荐",
+        "即将上线"
+      ],
+      "url": "https://www.firstshowing.net/2026/another-intense-teaser-for-wolf-cre3k-wild-australian-horror-sequel/",
+      "subtag": "即将上线",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/wolfcreek3maintsrimgbigsvtsr2.jpg"
+    },
+    {
+      "id": "rss-d39f09d72fc4",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "FirstShowing (新片预告)",
+      "date": "2026-12-29",
+      "duration": "热映/热播",
+      "title": "回顾：“电影中的 2026”回顾提醒我们爱就在那里",
+      "summary": "“事实是，如果你有一个最好的朋友，你甚至不会注意到自己变老了……”又到了一年中的这个时候！就在今年年底，完成了 12 m…",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.firstshowing.net/2026/looking-back-2026-in-film-recap-reminds-us-that-loves-out-there/",
+      "subtag": "热映/热播",
+      "image": "https://media2.firstshowing.net/firstshowing/img18/film2026recapteenievidmaintsr4.jpg?quality=98"
+    },
+    {
+      "id": "rss-c144d4081a64",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "热映/热播",
+      "title": "Neon 的 Jeff Deutchman 辞去收购、生产和开发总裁职务",
+      "summary": "独家报道：这位资深高管已在公司工作了近 10 年，最初是该公司团队的创始成员。",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
+      "subtag": "热映/热播"
+    },
+    {
+      "id": "rss-4c80152e1897",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "即将上线",
+      "title": "人工智能生成的《鬼灭之刃》同人电影因版权索赔而被 X 撤下",
+      "summary": "日本索尼音乐娱乐公司撤下了这部由粉丝制作的电影，其中涵盖了即将在即将上映的院线电影中探索的漫画章节。",
+      "tags": [
+        "影视推荐",
+        "即将上线"
+      ],
+      "url": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
+      "subtag": "即将上线"
+    },
+    {
+      "id": "rss-20485aac450e",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "热映/热播",
+      "title": "《复仇者联盟：世界末日》超越《奥德赛》成为 2026 年第二大国产影片",
+      "summary": "这部漫威混搭片只用了 10 天就在北美上映了克里斯托弗·诺兰的史诗巨制。",
+      "tags": [
+        "影视推荐",
+        "热映/热播"
+      ],
+      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
+      "subtag": "热映/热播"
+    },
+    {
+      "id": "rss-ebe0b999144b",
+      "topic": "drama",
+      "platform": "影视推荐",
+      "source": "IndieWire (电影与精品剧)",
+      "date": "2026-12-29",
+      "duration": "即将上线",
+      "title": "《人工》和《首秀》凸显了票房成功影响颁奖竞赛的不同方式",
+      "summary": "对于奖项竞争者来说，高的每屏平均票房可能会转化为在奥斯卡提名早上的超额表现。",
+      "tags": [
+        "影视推荐",
+        "即将上线"
+      ],
+      "url": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/",
+      "subtag": "即将上线"
+    },
+    {
+      "id": "rss-3c3a2a6cb5dc",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "跨黨派施壓後 貝安德稱英國「不能支持」美國轟炸古巴",
-      "summary": "貝安德稱，英國政府尚未看到足以證明美國採取軍事行動有正當理由的證據。",
+      "title": "数域上 GLₙ 的朗兰兹互易和大黎曼猜想",
+      "summary": "文章网址：https://github.com/constantterm/gln 评论网址：https://news.ycombinator.com/item?id=51102377 积分：19 # 评论：4",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "id": "rss-cd103dbeb6bf",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
+      "summary": "文章网址：https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html 评论网址：https...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+      "id": "rss-711573dcb633",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+      "summary": "文章网址：https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner 评论网址：https://news.ycombinat...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+      "id": "rss-ae13f8f54bb8",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "Hacker News 精选",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "那些时候美军试图击落金星",
+      "summary": "文章网址：https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html 评论网址：https://news.ycombinator.com...",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
+    },
+    {
+      "id": "rss-a5afb46d3620",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "2027 年人工智能给工人的礼物可能是更多需要修补的安全漏洞",
+      "summary": "人工智能尚未带来就业灾难，但它在创造建筑工作的同时挤压了初级程序员的压力，并可能对人们提出更多的需求来保卫……",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "id": "rss-89a3a6fec923",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "猜词游戏能否控制人工智能？",
+      "summary": "Perplexity 提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "id": "rss-c7432ebaf234",
+      "topic": "ai",
+      "platform": "科技资讯",
+      "source": "TechCrunch AI",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
+      "summary": "随着 OpenAI 和 Anthropic 拓展新市场，一位风险投资家和两位科技高管为希望保持竞争力的人工智能初创公司创始人分享了五个经验教训……",
+      "tags": [
+        "科技资讯"
+      ],
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "id": "rss-422a5deeba67",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "施密特·哈默·拉森 (Schmidt Hammer Lassen) 将把百货商店旧址改造成不莱梅新城区",
+      "summary": "丹麦建筑实践 Schmidt Hammer Lassen 与景观建筑和城市设计工作室 TOPOTEK 1 以及工程咨询公司 Werner S…",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen"
+    },
+    {
+      "id": "rss-3c09ce7cf6fc",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "Inspire / Bechu & Associés 建筑事务所",
+      "summary": "在拉德芳斯入口处，INSPIRE用木结构办公楼取代了混凝土钢塔，为商业发展开辟了一条新的低碳之路……",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes"
+    },
+    {
+      "id": "rss-245877a27f2f",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "2027 年建筑色彩趋势指向大地绿色和柔和粉色",
+      "summary": "除了彩通色彩研究所的年度公告外，各大涂料公司也分享了他们对 2027 年色彩趋势的看法。这些预测服务于……",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1191046/2027-color-trends-for-architecture-point-to-earthy-greens-and-muted-pinks"
+    },
+    {
+      "id": "rss-3467cc488bdd",
+      "topic": "design",
+      "platform": "设计媒体",
+      "source": "ArchDaily (空间与建筑)",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "2026 年最佳建筑图纸",
+      "summary": "又一年即将结束，ArchDaily 的策展人团队很高兴地展示一系列精选的最佳建筑图纸……",
+      "tags": [
+        "设计媒体"
+      ],
+      "url": "https://www.archdaily.com/1190741/the-best-architectural-drawings-of-2026"
+    },
+    {
+      "id": "rss-3def70e576c5",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "美国的打击可能会让古巴依赖中国，但北京不太可能拿起武器",
+      "summary": "美国的军事打击和华盛顿对古巴经济的封锁可能会促使哈瓦那向中国寻求更广泛的民事和紧急支持，但北京……",
       "tags": [
         "国际新闻"
       ],
-      "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14f8/live/27d23180-038f-11f2-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/23b065f1-0b4d-41c7-afce-723048564c31_9de32824.jpg?itok=Du-0SGLb&v=1798541919"
+    },
+    {
+      "id": "rss-fadaa466c3e6",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "“比稀土更强大”：中国有很多方式反击美国",
+      "summary": "据一家学术机构称，在与美国的竞争中，除了稀土之外，中国还有很多牌，包括药物成分和电力变压器……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/b7670465-bb22-4cf3-a728-5d5228eaa0e6_3bdb3e85.jpg?itok=5a0xG-Gi&v=1798529289"
+    },
+    {
+      "id": "rss-06feb3f6beba",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "美国袭击古巴港口如何突显中国国防供应链风险",
+      "summary": "中国应该从美国对古巴的袭击中吸取教训，加强国防供应链，并想方设法动员民用工业来促进发展……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/5446b463-31cc-4a95-9d86-628cfb2036b3_864a6e1f.jpg?itok=nW_M0Zaw&v=1798544012"
+    },
+    {
+      "id": "rss-72d7f6f7cf08",
+      "topic": "politics",
+      "platform": "国际新闻",
+      "source": "SCMP 中国动态",
+      "date": "2026-12-29",
+      "duration": "RSS 订阅",
+      "title": "美国芯片限制令中国光谷物理学家徐红星接受调查",
+      "summary": "中国最聪明的物理学家之一，他的工作和影响力帮助武汉光谷成为北京推动芯片自力更生的支柱，正在……",
+      "tags": [
+        "国际新闻"
+      ],
+      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/db0589f4-05c9-4390-9098-ca71150d5b8e_5ea70e9c.jpg?itok=RlceoRRa&v=1798537400"
     },
     {
       "id": "rss-3b13e79d8e29",
@@ -583,8 +1005,8 @@
       "source": "Collider (追剧与影评)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Margaret Qualley’s (Very) R-Rated Movie Is Officially Leaving Hulu",
-      "summary": "Margaret Qualley’s critically acclaimed R-rated body horror movie, Substance, is leaving streaming soon.",
+      "title": "玛格丽特·库利 (Margaret Qualley) 的（非常）R 级电影正式离开 Hulu",
+      "summary": "玛格丽特·库利 (Margaret Qualley) 广受好评的 R 级人体恐怖电影《物质》(Substance) 即将上映。",
       "tags": [
         "影视资讯",
         "热映/热播"
@@ -600,8 +1022,8 @@
       "source": "Collider (追剧与影评)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "Amanda Seyfried’s Very R-Rated Cult Masterpiece Is Officially Coming to Paramount+",
-      "summary": "Amanda Seyfried’s cult classic masterpiece with Megan Fox is officially coming to streaming soon.",
+      "title": "阿曼达·塞弗里德 (Amanda Seyfried) 的 R 级邪教杰作正式登陆派拉蒙+",
+      "summary": "阿曼达·塞弗里德 (Amanda Seyfried) 与梅根·福克斯 (Megan Fox) 合作的经典杰作即将正式上线。",
       "tags": [
         "影视资讯",
         "老片/老剧"
@@ -617,8 +1039,8 @@
       "source": "Collider (追剧与影评)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "5 Action Thriller Books Better Than Lee Child’s ‘Reacher’",
-      "summary": "The Reacher novels are some of the most popular action thrillers around, but the genre has plenty of options that are even better.",
+      "title": "5 本比 Lee Child 的《Reacher》更好的动作惊悚小说",
+      "summary": "《雷彻》小说是最受欢迎的动作惊悚小说之一，但这种类型还有很多更好的选择。",
       "tags": [
         "影视资讯",
         "热映/热播"
@@ -634,8 +1056,8 @@
       "source": "Collider (追剧与影评)",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "‘Hogwarts Legacy 2’ Has a Major Connection to HBO’s ‘Harry Potter’ Reboot",
-      "summary": "HBO’s Harry Potter series has a surprising connection to Hogwarts Legacy 2, with Warner Bros. coordinating story elements between both projects.",
+      "title": "《霍格沃茨遗产 2》与 HBO 重启的《哈利·波特》有重大关系",
+      "summary": "HBO 的《哈利·波特》系列与《霍格沃茨遗产 2》有着令人惊讶的联系，华纳兄弟协调了两个项目之间的故事元素。",
       "tags": [
         "影视资讯",
         "热映/热播"
@@ -651,8 +1073,8 @@
       "source": "SCMP 中国动态",
       "date": "2026-12-29",
       "duration": "RSS 订阅",
-      "title": "SCMP Plus’ year in review 2026: artificial intelligence",
-      "summary": "Artificial intelligence (AI) moved out of the research lab and into the real world in 2026 as start-ups went from chasing benchmark scores to facing financial r…",
+      "title": "SCMP Plus 2026年回顾：人工智能",
+      "summary": "人工智能 (AI) 将于 2026 年走出研究实验室，进入现实世界，初创企业从追逐基准分数转向面临财务问题……",
       "tags": [
         "国际新闻"
       ],
@@ -713,8 +1135,8 @@
       "source": "Roger Ebert (经典与新片影评)",
       "date": "2026-12-28",
       "duration": "热映/热播",
-      "title": "The Ten Best Video Games of 2026",
-      "summary": "The best games of 2026 from Grand Theft Auto to Resident Evil to many more.",
+      "title": "2026 年十佳视频游戏",
+      "summary": "2026 年最佳游戏，从《侠盗猎车手》到《生化危机》等等。",
       "tags": [
         "影视推荐",
         "热映/热播"
@@ -730,8 +1152,8 @@
       "source": "The Guardian 电影推荐",
       "date": "2026-12-28",
       "duration": "老片/老剧",
-      "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
-      "summary": "The latest in our series of writers picking their go-to comfort rewatches is a tribute to Hayao Miyazaki’s inspiring fantasy If you were a young witch tasked wi…",
+      "title": "“每当我感觉失去方向时”：为什么《魔女宅急便》是我感觉良好的电影",
+      "summary": "我们精选的舒适重看系列作家中的最新作品是对宫崎骏鼓舞人心的幻想的致敬，如果你是一个年轻的女巫，任务是……",
       "tags": [
         "影视推荐",
         "老片/老剧"
@@ -747,8 +1169,8 @@
       "source": "YouTube · Apple TV+ 预告",
       "date": "2026-12-28",
       "duration": "热映/热播",
-      "title": "Nothing like a dad joke to ring in the new year. #Shrinking — Now Streaming",
-      "summary": "Shrinking Season 3 is now streaming on Apple TV https://apple.co/_Shrinking Shrinking follows a grieving therapist (Jason Segel) who starts to break the rules a…",
+      "title": "没有什么比爸爸的笑话更能敲响新年的钟声了。 #Shrinking — 现在正在流式传输",
+      "summary": "《Shrinking》第 3 季现已在 Apple TV 上播出 https://apple.co/_Shrinking 《Shrinking》讲述了一位悲伤的治疗师（杰森·席格尔饰）开始违反规则……",
       "tags": [
         "YouTube",
         "热映/热播"
@@ -758,46 +1180,18 @@
       "image": "https://i1.ytimg.com/vi/HbztgPVMjC0/hqdefault.jpg"
     },
     {
-      "id": "rss-9c96e181c491",
-      "topic": "ai",
-      "platform": "科技资讯",
-      "source": "TechCrunch AI",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World…",
-      "tags": [
-        "科技资讯"
-      ],
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-    },
-    {
       "id": "rss-fc90148f9ff7",
       "topic": "ui",
       "platform": "设计媒体",
       "source": "Codrops (交互与动效)",
       "date": "2026-12-28",
       "duration": "RSS 订阅",
-      "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
-      "summary": "How a project started by Fabrice Bellard in 2000 became a cornerstone of digital media, and the people and community behind it.",
+      "title": "快进：FFmpeg 及其背后的人的非凡故事",
+      "summary": "Fabrice Bellard 于 2000 年启动的一个项目如何成为数字媒体及其背后的人员和社区的基石。",
       "tags": [
         "设计媒体"
       ],
       "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/"
-    },
-    {
-      "id": "rss-0f39599f7963",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Trinkets",
-      "summary": "Tiny animated SVG illustrations Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/trinkets"
     },
     {
       "id": "rss-8da83bcc76cd",
@@ -806,429 +1200,12 @@
       "source": "Product Hunt",
       "date": "2026-12-28",
       "duration": "RSS 订阅",
-      "title": "TinyASR by Telegram",
-      "summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+      "title": "Telegram 的 TinyASR",
+      "summary": "75 种语言的离线语音转文本，一个模型约 35 MB 讨论 |关联",
       "tags": [
         "设计媒体"
       ],
       "url": "https://www.producthunt.com/products/telegram-messenger"
-    },
-    {
-      "id": "rss-a32bbd3728fc",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "Dezeen (设计灵感)",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
-      "summary": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters…",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
-      "image": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg"
-    },
-    {
-      "id": "rec-classic-ikiru-1952",
-      "topic": "drama",
-      "subtag": "老片/老剧",
-      "platform": "影视推荐",
-      "source": "Roger Ebert · 影史经典",
-      "date": "2026-12-28",
-      "duration": "老片/老剧",
-      "title": "经典重温｜黑泽明《生之欲》（1952）：把余生活成一道光",
-      "summary": "一位在市政厅浑浑噩噩工作了三十年的老科长，得知生命所剩无几后，第一次认真追问“人该如何活着”。极其适合在疲惫的周末晚上静下心重看。",
-      "tags": [
-        "老片/老剧",
-        "日本电影",
-        "影史经典"
-      ],
-      "url": "https://www.rogerebert.com/reviews/great-movie-ikiru-1952",
-      "image": "https://www.rogerebert.com/wp-content/uploads/2024/03/Ikiru.jpg"
-    },
-    {
-      "id": "rec-now-guardian-hidden-tv",
-      "topic": "drama",
-      "subtag": "热映/热播",
-      "platform": "影视推荐",
-      "source": "The Guardian · 遗珠剧单",
-      "date": "2026-12-28",
-      "duration": "热映/热播",
-      "title": "冷门神剧｜2026 你可能错过的宝藏美剧与英剧清单",
-      "summary": "避开铺天盖地的流量剧，专门挖出《Little Bird》《The Four Seasons》《Stick》《La Mesias》等口碑炸裂却宣传低调的高分剧集。",
-      "tags": [
-        "热映/热播",
-        "美剧",
-        "英剧"
-      ],
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026"
-    },
-    {
-      "id": "rss-f3bf27f67aa0",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Nuko",
-      "summary": "AI-friendly browser-based motion design tool Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/nuko"
-    },
-    {
-      "id": "rss-c30d718757c1",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Stint Browser",
-      "summary": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/stint"
-    },
-    {
-      "id": "rss-a019819d32d3",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "Cloudy",
-      "summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/cloudy-7"
-    },
-    {
-      "id": "rss-c3121311bd95",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-28",
-      "duration": "RSS 订阅",
-      "title": "NVIDIA Open Computer Agent (NOCA)",
-      "summary": "Open-source AI agent for secure computer automation Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/nvidia"
-    },
-    {
-      "id": "yt-copilot-selftest",
-      "topic": "ai",
-      "platform": "YouTube",
-      "source": "YouTube · GitHub",
-      "date": "2026-12-28",
-      "duration": "新发布",
-      "title": "用 GitHub Copilot 自动化构建会「自我测试」的网页应用",
-      "summary": "演示最新 AI Agent 编程循环如何自动写代码、跑测试、修 bug 并验证页面表现，有助于理解中小团队怎么用少量人力维护内部工具。",
-      "tags": [
-        "AI Agent",
-        "内部工具",
-        "自动化测试"
-      ],
-      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E",
-      "image": "https://i.ytimg.com/vi/lXG4i35W9-E/hqdefault.jpg"
-    },
-    {
-      "id": "wallpaper-oppo-photo",
-      "topic": "design",
-      "platform": "设计媒体",
-      "source": "Wallpaper*",
-      "date": "2026-12-28",
-      "duration": "视觉欣赏",
-      "title": "OPPO 摄影奖 2026：移动影像构图与视觉叙事的变化",
-      "summary": "从获奖作品观察当下日常光影、街头几何构图与人物情绪表达的新取向，适合用来校准审美与平面构图直觉。",
-      "tags": [
-        "摄影构图",
-        "平面灵感",
-        "视觉"
-      ],
-      "url": "https://www.wallpaper.com/art/photography/oppo-photography-awards-2026"
-    },
-    {
-      "id": "scmp-china-ai-law",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 中国政治",
-      "date": "2026-12-28",
-      "duration": "重点政策",
-      "title": "中国最高立法机构开始审议首部综合性人工智能法草案",
-      "summary": "标志着国内 AI 治理从分散的部门规章迈向更高层级的综合立法阶段，未来将直接影响企业合规边界、数据安全与 AI 应用准入。",
-      "tags": [
-        "中国政治",
-        "AI 立法",
-        "监管政策"
-      ],
-      "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
-    },
-    {
-      "id": "scmp-trump-chip-bill",
-      "topic": "politics",
-      "platform": "国际新闻",
-      "source": "SCMP · 美国政治",
-      "date": "2026-12-28",
-      "duration": "时事快讯",
-      "title": "特朗普意外表态：不会签署对华芯片法案，但将任其生效",
-      "summary": "释放出美国国内对科技限制法案的微妙博弈信号，涉及未来一年半导体供应链预期与中美科技议题的谈判节奏。",
-      "tags": [
-        "美国政治",
-        "芯片法案",
-        "国际时事"
-      ],
-      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law"
-    },
-    {
-      "id": "rss-597f1f115f48",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Apple TV+ 预告",
-      "date": "2026-12-27",
-      "duration": "热映/热播",
-      "title": "Just another day at the office for Stephen Graham and Rory Culkin. #Nocturne — Now Streaming",
-      "summary": "Catching a killer means crossing the line. Liev Schreiber, Zazie Beetz, and Stephen Graham star in Nocturne, now streaming on Apple TV. https://apple.co/_Noctur…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/xGfuxprVyr0",
-      "subtag": "热映/热播",
-      "image": "https://i1.ytimg.com/vi/xGfuxprVyr0/hqdefault.jpg"
-    },
-    {
-      "id": "rec-classic-yiyi-2000",
-      "topic": "drama",
-      "subtag": "老片/老剧",
-      "platform": "影视推荐",
-      "source": "Criterion · 经典片单",
-      "date": "2026-12-27",
-      "duration": "老片/老剧",
-      "title": "经典重温｜杨德昌《一一》（2000）：每个人只能看到一半的真相",
-      "summary": "从台北一个中产家庭的婚礼开始，用祖孙三代人的视角温和却透彻地讲透中年危机、初恋遗憾与日常里的孤独。被全球影评界公认为 21 世纪最佳华语电影之一。",
-      "tags": [
-        "老片/老剧",
-        "台湾电影",
-        "豆瓣高分"
-      ],
-      "url": "https://www.criterion.com/current/posts/429-yi-yi-time-and-space"
-    },
-    {
-      "id": "rss-d5ae79567f8b",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-27",
-      "duration": "RSS 订阅",
-      "title": "Dinghy Chat",
-      "summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/dinghy-2"
-    },
-    {
-      "id": "rss-6a8deb70fb14",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Netflix 预告",
-      "date": "2026-12-26",
-      "duration": "热映/热播",
-      "title": "BILLS WIN FOR CHRISTMAS",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/a8ct-bnEH-Y",
-      "subtag": "热映/热播",
-      "image": "https://i2.ytimg.com/vi/a8ct-bnEH-Y/hqdefault.jpg"
-    },
-    {
-      "id": "rss-2caa20145b86",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Netflix 预告",
-      "date": "2026-12-26",
-      "duration": "热映/热播",
-      "title": "stress level: josh allen",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/S8JXVDVQFsE",
-      "subtag": "热映/热播",
-      "image": "https://i4.ytimg.com/vi/S8JXVDVQFsE/hqdefault.jpg"
-    },
-    {
-      "id": "rss-b1dfda431864",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Apple TV+ 预告",
-      "date": "2026-12-26",
-      "duration": "热映/热播",
-      "title": "Santa’s taking the rest of the year off. #ShesFine — A new comedy series, premiering January 27",
-      "summary": "Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV TikTok: https://tiktok.com/@A…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/gVwq1D6oR00",
-      "subtag": "热映/热播",
-      "image": "https://i4.ytimg.com/vi/gVwq1D6oR00/hqdefault.jpg"
-    },
-    {
-      "id": "rec-now-guardian-40-guide",
-      "topic": "drama",
-      "subtag": "热映/热播",
-      "platform": "影视推荐",
-      "source": "The Guardian · 补片指南",
-      "date": "2026-12-26",
-      "duration": "热映/热播",
-      "title": "假日宅家片单：40 部新老高分电影与剧集一次打包",
-      "summary": "把院线热映、流媒体新上线与百看不厌的经典老片混搭整理，覆盖悬疑、剧情、喜剧与家庭题材，休息时翻开就能直接选片。",
-      "tags": [
-        "热映/热播",
-        "新老混搭",
-        "周末片单"
-      ],
-      "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics"
-    },
-    {
-      "id": "rss-74202cd639ed",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Netflix 预告",
-      "date": "2026-12-25",
-      "duration": "热映/热播",
-      "title": "Ben Johnson knew what you wanted for Christmas. NFL Christmas Gameday is LIVE on Netflix!",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/kBH4PPZfP0U",
-      "subtag": "热映/热播",
-      "image": "https://i4.ytimg.com/vi/kBH4PPZfP0U/hqdefault.jpg"
-    },
-    {
-      "id": "rss-5f577cfd4f55",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Netflix 预告",
-      "date": "2026-12-25",
-      "duration": "热映/热播",
-      "title": "NFL Christmas Gameday gifts for DA BEARS 🎁",
-      "summary": "About Netflix: Netflix is one of the world’s leading entertainment services offering TV series, films, games and live programming across a wide variety of genre…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/sIh6v3y9mPY",
-      "subtag": "热映/热播",
-      "image": "https://i4.ytimg.com/vi/sIh6v3y9mPY/hqdefault.jpg"
-    },
-    {
-      "id": "rss-3f1f05aa9080",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Product Hunt",
-      "date": "2026-12-25",
-      "duration": "RSS 订阅",
-      "title": "Wee Woo",
-      "summary": "A security guard for your MacBook Discussion | Link",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://www.producthunt.com/products/wee-woo"
-    },
-    {
-      "id": "rss-150a83f7b0f6",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "Roger Ebert (经典与新片影评)",
-      "date": "2026-12-24",
-      "duration": "热映/热播",
-      "title": "The Final Season of Netflix’s “Emily in Paris” is The Fondest of Farewells",
-      "summary": "Despite its faults, the show is about love in every form.",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.rogerebert.com/streaming/emily-in-paris-season-6-netflix-tv-review-2026",
-      "subtag": "热映/热播",
-      "image": "https://www.rogerebert.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_30_03_03R.jpg"
-    },
-    {
-      "id": "rss-4e84a4f6d9e6",
-      "topic": "drama",
-      "platform": "YouTube",
-      "source": "YouTube · Apple TV+ 预告",
-      "date": "2026-12-24",
-      "duration": "热映/热播",
-      "title": "Nice list behavior. Snoopy Presents: 12 Days of Snoopy — Now Streaming #Snoopy #AppleTV",
-      "summary": "Featuring brand new songs from John Legend, Kamasi Washington, Leon Bridges and Laufey. Snoopy Presents: 12 Days of Snoopy is now streaming on Apple TV. #12Days…",
-      "tags": [
-        "YouTube",
-        "热映/热播"
-      ],
-      "url": "https://www.youtube.com/shorts/KWIzn1HgmDQ",
-      "subtag": "热映/热播",
-      "image": "https://i4.ytimg.com/vi/KWIzn1HgmDQ/hqdefault.jpg"
-    },
-    {
-      "id": "rss-862f603a8311",
-      "topic": "ui",
-      "platform": "设计媒体",
-      "source": "Codrops (交互与动效)",
-      "date": "2026-12-24",
-      "duration": "RSS 订阅",
-      "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
-      "summary": "Our picks from the newest Discover entries, from webcam kitesurfing to a font that highlights code.",
-      "tags": [
-        "设计媒体"
-      ],
-      "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/"
-    },
-    {
-      "id": "rec-upcoming-tvn-2027",
-      "topic": "drama",
-      "subtag": "即将上线",
-      "platform": "影视推荐",
-      "source": "韩剧前瞻 · 2027 片单",
-      "date": "2026-12-24",
-      "duration": "即将上线",
-      "title": "即将上线｜tvN 2027 开年重磅韩剧片单（附题材与档期）",
-      "summary": "1 月 4 日特工喜剧《退休特工管理组》、1 月 16 日金宣虎×金允石合作新剧、2 月职场奇幻剧、3 月全度妍×朴海秀主演新作，追剧日历提前码住。",
-      "tags": [
-        "即将上线",
-        "韩剧",
-        "2027片单"
-      ],
-      "url": "https://www.soompi.com/article/1899874wpp/watch-tvn-announces-2027-drama-lineup"
-    },
-    {
-      "id": "rss-d717f33330fd",
-      "topic": "drama",
-      "platform": "影视推荐",
-      "source": "Roger Ebert (经典与新片影评)",
-      "date": "2026-12-23",
-      "duration": "热映/热播",
-      "title": "The Great Craft of 2026, Part Two",
-      "summary": "Some of our favorite art of 2026.",
-      "tags": [
-        "影视推荐",
-        "热映/热播"
-      ],
-      "url": "https://www.rogerebert.com/features/the-great-craft-of-2026-part-two",
-      "subtag": "热映/热播",
-      "image": "https://www.rogerebert.com/wp-content/uploads/2026/07/Wildwood.jpg"
     }
   ]
 }
