@@ -8,6 +8,12 @@
   <meta name="apple-mobile-web-app-title" content="灵感雷达" />
   <meta name="theme-color" content="#F6F4EC" />
   <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Light.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Regular.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Medium.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Semibold.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@4.1.0/lib/Normal/MiSans-Bold.min.css" />
   <title>每日灵感雷达 · Daily Radar</title>
   <style>
     @font-face {
@@ -66,10 +72,11 @@
       --shadow-card: 0 6px 24px rgba(120, 96, 30, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
     }
 
-    * {
+    html, body, *, *::before, *::after,
+    button, input, select, textarea, code, pre {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
-      font-family: "MiSansApp", "MiSans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-family: "MiSans", "MiSansApp", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif !important;
     }
 
     body {
